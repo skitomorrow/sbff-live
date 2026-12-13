@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-13T19:45:26.512036+00:00",
+"updated": "2026-12-13T19:50:36.326380+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -9,9 +9,9 @@
 "owner": "Ryan",
 "team_id": "1",
 "team": "Multi-Agentic Swarm",
-"pts": 66.46,
+"pts": 70.26,
 "proj": 129.28,
-"wp": 0.81,
+"wp": 0.85,
 "left": [
 {
 "name": "Cam Ward",
@@ -114,15 +114,15 @@
 "inj": ""
 }
 ],
-"proj_left": 62.82
+"proj_left": 59.02
 },
 "b": {
 "owner": "Mark",
 "team_id": "9",
 "team": "Set it & Forget it",
-"pts": 57.42,
+"pts": 58.62,
 "proj": 122.23,
-"wp": 0.18999999999999995,
+"wp": 0.15000000000000002,
 "left": [
 {
 "name": "Joe Milton",
@@ -205,7 +205,7 @@
 "inj": ""
 }
 ],
-"proj_left": 64.81
+"proj_left": 63.61
 },
 "decided": null,
 "id": "g0"
@@ -216,9 +216,9 @@
 "owner": "Jay",
 "team_id": "2",
 "team": "Firesale",
-"pts": 40.72,
+"pts": 50.32,
 "proj": 122.33,
-"wp": 0.55,
+"wp": 0.6799999999999999,
 "left": [
 {
 "name": "Breece Hall",
@@ -311,15 +311,15 @@
 "inj": ""
 }
 ],
-"proj_left": 81.61
+"proj_left": 72.01
 },
 "b": {
 "owner": "Andre",
 "team_id": "3",
 "team": "Master Shraders Cook Clan",
-"pts": 35.3,
+"pts": 36.1,
 "proj": 119.51,
-"wp": 0.44999999999999996,
+"wp": 0.32000000000000006,
 "left": [
 {
 "name": "Brock Purdy",
@@ -412,7 +412,7 @@
 "inj": ""
 }
 ],
-"proj_left": 84.21
+"proj_left": 83.41
 },
 "decided": null,
 "id": "g1"
@@ -423,9 +423,9 @@
 "owner": "Watkins",
 "team_id": "4",
 "team": "No FNG way",
-"pts": 53.84,
+"pts": 55.94,
 "proj": 127.23,
-"wp": 0.6,
+"wp": 0.64,
 "left": [
 {
 "name": "Jared Goff",
@@ -518,7 +518,7 @@
 "inj": ""
 }
 ],
-"proj_left": 73.39
+"proj_left": 71.29
 },
 "b": {
 "owner": "Tino",
@@ -526,7 +526,7 @@
 "team": "All Barkley No Bite",
 "pts": 19.58,
 "proj": 123.56,
-"wp": 0.4,
+"wp": 0.36,
 "left": [
 {
 "name": "Trevor Lawrence",
@@ -642,7 +642,7 @@
 "team": "I May Field a Good Team in '27",
 "pts": 57.24,
 "proj": 118.07,
-"wp": 0.5,
+"wp": 0.42000000000000004,
 "left": [
 {
 "name": "Jayden Daniels",
@@ -741,9 +741,9 @@
 "owner": "Wiggy",
 "team_id": "8",
 "team": "Good as Golden",
-"pts": 49.24,
+"pts": 54.0,
 "proj": 133.78,
-"wp": 0.5,
+"wp": 0.58,
 "left": [
 {
 "name": "Caleb Williams",
@@ -846,7 +846,7 @@
 "inj": ""
 }
 ],
-"proj_left": 84.54
+"proj_left": 79.78
 },
 "decided": null,
 "id": "g3"
@@ -859,7 +859,7 @@
 "team": "Gibbs Loves a Krafty",
 "pts": 58.94,
 "proj": 125.25,
-"wp": 0.29000000000000004,
+"wp": 0.25,
 "left": [
 {
 "name": "Josh Allen",
@@ -968,9 +968,9 @@
 "owner": "Jon",
 "team_id": "7",
 "team": "Likely Caff Injuries",
-"pts": 55.66,
+"pts": 61.38,
 "proj": 148.96,
-"wp": 0.71,
+"wp": 0.75,
 "left": [
 {
 "name": "Patrick Mahomes",
@@ -1073,7 +1073,7 @@
 "inj": ""
 }
 ],
-"proj_left": 93.3
+"proj_left": 87.58
 },
 "decided": null,
 "id": "g4"
@@ -1180,7 +1180,7 @@
 "nfl": "TEN",
 "slot": "QB",
 "inj": "",
-"pts": 10.44,
+"pts": 10.64,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@DET"
@@ -1202,7 +1202,7 @@
 "nfl": "IND",
 "slot": "RB",
 "inj": "",
-"pts": 6.2,
+"pts": 8.4,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@PHI"
@@ -1257,7 +1257,7 @@
 "nfl": "IND",
 "slot": "Q/W/R/T",
 "inj": "",
-"pts": 20.02,
+"pts": 21.42,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@PHI"
@@ -1390,7 +1390,7 @@
 "nfl": "NYJ",
 "slot": "RB",
 "inj": "",
-"pts": 4.3,
+"pts": 5.3,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs DEN"
@@ -1434,7 +1434,7 @@
 "nfl": "KC",
 "slot": "TE",
 "inj": "",
-"pts": 7.6,
+"pts": 16.2,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@CIN"
@@ -1600,7 +1600,7 @@
 "nfl": "HOU",
 "slot": "RB",
 "inj": "",
-"pts": 3.7,
+"pts": 4.5,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@WAS"
@@ -1701,7 +1701,7 @@
 "nfl": "NYJ",
 "slot": "BN",
 "inj": "",
-"pts": 4.92,
+"pts": 5.52,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs DEN"
@@ -1854,7 +1854,7 @@
 "nfl": "HOU",
 "slot": "K",
 "inj": "",
-"pts": 10.2,
+"pts": 12.3,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@WAS"
@@ -1933,7 +1933,7 @@
 "nfl": "BAL",
 "slot": "BN",
 "inj": "",
-"pts": 6.9,
+"pts": 9.3,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TB"
@@ -2352,7 +2352,7 @@
 "nfl": "KC",
 "slot": "QB",
 "inj": "",
-"pts": 2.08,
+"pts": 7.8,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@CIN"
@@ -2475,7 +2475,7 @@
 "nfl": "CLE",
 "slot": "BN",
 "inj": "",
-"pts": 5.0,
+"pts": 11.9,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs ATL"
@@ -2519,7 +2519,7 @@
 "nfl": "NYJ",
 "slot": "BN",
 "inj": "",
-"pts": 0.7,
+"pts": 1.9,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs DEN"
@@ -2573,7 +2573,7 @@
 "nfl": "KC",
 "slot": "RB",
 "inj": "",
-"pts": 8.0,
+"pts": 8.6,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@CIN"
@@ -2628,7 +2628,7 @@
 "nfl": "CLE",
 "slot": "Q/W/R/T",
 "inj": "",
-"pts": 9.58,
+"pts": 13.74,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs ATL"
@@ -2816,7 +2816,7 @@
 "nfl": "TEN",
 "slot": "W/R/T",
 "inj": "",
-"pts": 4.3,
+"pts": 5.5,
 "game": "live",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@DET"
@@ -3283,8 +3283,8 @@
 "GB": "upcoming",
 "PIT": "upcoming",
 "JAX": "upcoming",
-"DAL": "bye",
-"ARI": "bye"
+"ARI": "bye",
+"DAL": "bye"
 },
 "decided": {},
 "undecided": [
@@ -3414,31 +3414,31 @@
 "w": 13,
 "l": 1,
 "t": 0,
-"pf": 1961.38,
+"pf": 1963.48,
 "pf_season": 1907.54,
-"wk": 53.84
+"wk": 55.94
 },
 {
 "seed": 2,
-"owner": "Rich",
-"team": "Gibbs Loves a Krafty",
+"owner": "Jon",
+"team": "Likely Caff Injuries",
 "w": 10,
 "l": 4,
+"t": 0,
+"pf": 1959.84,
+"pf_season": 1898.46,
+"wk": 61.38
+},
+{
+"seed": 3,
+"owner": "Rich",
+"team": "Gibbs Loves a Krafty",
+"w": 9,
+"l": 5,
 "t": 0,
 "pf": 1891.78,
 "pf_season": 1832.84,
 "wk": 58.94
-},
-{
-"seed": 3,
-"owner": "Jon",
-"team": "Likely Caff Injuries",
-"w": 9,
-"l": 5,
-"t": 0,
-"pf": 1954.12,
-"pf_season": 1898.46,
-"wk": 55.66
 },
 {
 "seed": 4,
@@ -3447,9 +3447,9 @@
 "w": 8,
 "l": 6,
 "t": 0,
-"pf": 1723.34,
+"pf": 1732.94,
 "pf_season": 1682.62,
-"wk": 40.72
+"wk": 50.32
 },
 {
 "seed": 5,
@@ -3458,31 +3458,31 @@
 "w": 7,
 "l": 7,
 "t": 0,
-"pf": 1863.88,
+"pf": 1864.68,
 "pf_season": 1828.58,
-"wk": 35.3
+"wk": 36.1
 },
 {
 "seed": 6,
-"owner": "Mark",
-"team": "Set it & Forget it",
-"w": 7,
-"l": 7,
-"t": 0,
-"pf": 1788.68,
-"pf_season": 1731.26,
-"wk": 57.42
-},
-{
-"seed": null,
 "owner": "Wiggy",
 "team": "Good as Golden",
 "w": 6,
 "l": 8,
 "t": 0,
-"pf": 1787.88,
+"pf": 1792.64,
 "pf_season": 1738.64,
-"wk": 49.24
+"wk": 54.0
+},
+{
+"seed": null,
+"owner": "Mark",
+"team": "Set it & Forget it",
+"w": 7,
+"l": 7,
+"t": 0,
+"pf": 1789.88,
+"pf_season": 1731.26,
+"wk": 58.62
 },
 {
 "seed": null,
@@ -3502,9 +3502,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1543.88,
+"pf": 1547.68,
 "pf_season": 1477.42,
-"wk": 66.46
+"wk": 70.26
 },
 {
 "seed": null,
@@ -3915,10 +3915,10 @@
 ]
 },
 "Mark": {
-"n_in": 32,
+"n_in": 24,
 "n_total": 32,
-"status": "clinched",
-"in_if": "Clinched.",
+"status": "alive",
+"in_if": "Mark beats Ryan \u2014 OR \u2014 Andre beats Jay",
 "bye_if": null,
 "bye_n": 0,
 "seeds": [
@@ -3929,13 +3929,13 @@
 },
 {
 "seed": 5,
-"n": 16,
-"if": "Andre beats Jay"
+"n": 12,
+"if": "Mark beats Ryan and Andre beats Jay \u2014 OR \u2014 Andre beats Jay and Chris beats Wiggy"
 },
 {
 "seed": 6,
-"n": 8,
-"if": "Ryan beats Mark and Jay beats Andre"
+"n": 4,
+"if": "Ryan beats Mark and Andre beats Jay and Wiggy beats Chris"
 }
 ],
 "best_seed": 4,
@@ -3948,7 +3948,7 @@
 },
 {
 "game": "g1",
-"want": "a",
+"want": "b",
 "own": false
 }
 ]
@@ -3983,26 +3983,36 @@
 ]
 },
 "Wiggy": {
-"n_in": 16,
+"n_in": 24,
 "n_total": 32,
 "status": "alive",
-"in_if": "Andre beats Jay",
+"in_if": "Ryan beats Mark \u2014 OR \u2014 Andre beats Jay",
 "bye_if": null,
 "bye_n": 0,
 "seeds": [
 {
+"seed": 5,
+"n": 4,
+"if": "Ryan beats Mark and Andre beats Jay and Wiggy beats Chris"
+},
+{
 "seed": 6,
-"n": 16,
-"if": "Andre beats Jay"
+"n": 20,
+"if": "Mark beats Ryan and Andre beats Jay \u2014 OR \u2014 Ryan beats Mark and Jay beats Andre \u2014 OR \u2014 Ryan beats Mark and Chris beats Wiggy"
 }
 ],
-"best_seed": 6,
+"best_seed": 5,
 "worst_seed": 6,
 "interests": [
 {
 "game": "g3",
 "want": "b",
 "own": true
+},
+{
+"game": "g0",
+"want": "a",
+"own": false
 },
 {
 "game": "g1",
