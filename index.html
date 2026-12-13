@@ -38,7 +38,11 @@ h1 span{color:var(--amber)}
 h2{font-family:var(--disp);font-weight:700;font-size:28px;line-height:1;margin:0 0 12px;text-transform:uppercase;letter-spacing:.01em}
 h3{font-family:var(--disp);font-size:18px;text-transform:uppercase;letter-spacing:.03em;font-weight:600;margin:0 0 6px;color:var(--ink-2)}
 section{margin-bottom:40px}
-.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:28px;font-family:var(--mono);font-size:12.5px;color:var(--ink-3)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:28px;font-family:var(--mono);font-size:12.5px;color:var(--ink-3);position:sticky;top:0;background:var(--bg);z-index:5}
+.jump{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;display:flex;gap:14px;flex-wrap:wrap;margin:-8px 0 18px}
+.jump a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line)}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.team-m{display:none}
 .bar .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--field-ink);margin-right:6px;vertical-align:middle;animation:pulse 2s infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 .toggle{display:inline-flex;border:1px solid var(--line);background:var(--panel)}
@@ -110,6 +114,38 @@ summary{cursor:pointer;font-family:var(--mono);font-size:12px;color:var(--ink-3)
 .rules b{font-weight:600}
 .pfrace{margin-top:12px}
 footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px solid var(--line);padding-top:14px;line-height:1.6}
+@media (max-width:640px){
+  body{font-size:16px;padding-block:18px 48px}
+  h1{font-size:clamp(36px,11vw,48px)}
+  .sub{font-size:15.5px;margin-bottom:14px}
+  h2{font-size:24px}
+  section{margin-bottom:30px}
+  .bar{display:grid;grid-template-columns:1fr auto;gap:6px 10px;padding:7px 0;margin-bottom:16px;font-size:11px}
+  .bar > span:first-child{grid-column:1;grid-row:1}
+  .bar > span:last-child{grid-column:2;grid-row:1;text-align:right}
+  .toggle{grid-column:1/-1;grid-row:2;display:flex}
+  .toggle button{flex:1;padding:8px 6px;text-align:center;font-size:11.5px}
+  #next{display:none}
+  table{font-size:13.5px}
+  th,td{padding:7px 7px}
+  td.num,th.num{font-size:13px}
+  .hide-m{display:none}
+  .games{grid-template-columns:1fr}
+  .game{padding:12px 13px}
+  .game .row,.game .hdr{grid-template-columns:1fr 78px 78px;gap:6px}
+  .game .score{font-size:22px}
+  .game .who{font-size:20px}
+  .card-head{padding:11px 13px 2px}
+  .card-head h2{font-size:23px}
+  .card-body{padding:2px 13px 12px;font-size:14.5px}
+  .needs{font-size:15.5px}
+  .seedlist li{grid-template-columns:26px 1fr;gap:8px;font-size:13.5px}
+  .seed{font-size:16px}
+  .math .m{font-size:13.5px}
+  .math .m .left{font-size:12.5px}
+  .rules ol{font-size:14px}
+  .pfrace h3{font-size:16px}
+}
 #err{display:none;background:var(--danger-soft);color:var(--danger);padding:10px 14px;font-family:var(--mono);font-size:13px;margin-bottom:16px}
 </style>
 </head>
@@ -122,28 +158,29 @@ footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px 
 <div class="bar">
   <span><span class="dot" id="dot"></span><span id="updated">Loading…</span></span>
   <span class="toggle" role="group" aria-label="Points basis"><button id="b-proj" class="on">Live projections</button><button id="b-live">If it ended now</button></span>
-  <span><span id="next">next refresh —</span> · <a href="#" id="now" style="color:var(--amber-ink)">refresh now</a></span>
+  <span><span id="next">next refresh — · </span><a href="#" id="now" style="color:var(--amber-ink)">refresh now</a></span>
 </div>
+<nav class="jump"><a href="#standings-sec">Standings</a><a href="#games-sec">Games</a><a href="#owners-sec">Owners</a><a href="#format-sec">Format</a></nav>
 
-<section>
+<section id="standings-sec">
 <h2 id="st-title">Standings if projections hold</h2>
-<table id="standings"></table>
+<div class="tscroll"><table id="standings"></table></div>
 <p class="note" id="st-note"></p>
 <div class="pfrace" id="pfrace"></div>
 </section>
 
-<section>
+<section id="games-sec">
 <h2>The Games</h2>
 <div class="games" id="games"></div>
 <p class="note">Bar = Yahoo live win probability. Live proj = points scored so far plus, for each starter still playing, a share of his FantasyPros projection scaled to the game clock, plus full projections for starters yet to kick off. It tracks Yahoo's live projection within a few points. Open Starters for the per-player view (score → live projection).</p>
 </section>
 
-<section>
+<section id="owners-sec">
 <h2>What Each Owner Needs</h2>
 <div class="cards" id="cards"></div>
 </section>
 
-<section class="rules">
+<section class="rules" id="format-sec">
 <h2>Format</h2>
 <ol>
 <li><b>Six teams.</b> Seeds 1 through 5 are the five best records (Yahoo tiebreak: season points). <b>Seed 6 is the highest-scoring team of the five that are left, record be damned.</b></li>
@@ -241,12 +278,12 @@ function renderGames(){
 function renderStandings(){
   const view = data['view_'+mode], scen = data['scen_'+mode];
   $('st-title').textContent = mode==='proj' ? 'Standings if live projections hold' : 'Standings if every game ended now';
-  let rows = `<tr><th>Seed</th><th>Owner</th><th>Team</th><th class="num">W–L</th><th class="num">Wk 14</th><th class="num">PF</th><th>Status</th></tr>`;
+  let rows = `<tr><th>Seed</th><th>Owner</th><th class="hide-m">Team</th><th class="num">W–L</th><th class="num">Wk 14</th><th class="num">PF</th><th>Status</th></tr>`;
   view.forEach((r,i) => {
     const s = scen[r.owner];
     const cls = (i===6?'cut ':'') + (i<2?'bye':'');
     const st = s.status==='clinched' ? (s.bye_if==='Clinched.' ? 'Clinched bye' : s.bye_if ? 'Clinched · bye in play' : 'Clinched') : s.status==='alive' ? `Alive · in ${s.n_in} of ${s.n_total}` : 'Eliminated';
-    rows += `<tr class="${cls}"><td class="num">${r.seed??'—'}</td><td><b>${esc(r.owner)}</b></td><td style="color:var(--ink-2)">${esc(r.team)}</td><td class="num">${r.w}–${r.l}${r.t?'–'+r.t:''}</td><td class="num">${fmt(r.wk)}</td><td class="num">${fmt(r.pf)}</td><td>${st}</td></tr>`;
+    rows += `<tr class="${cls}"><td class="num">${r.seed??'—'}</td><td><b>${esc(r.owner)}</b><span class="team-m">${esc(r.team)}</span></td><td class="hide-m" style="color:var(--ink-2)">${esc(r.team)}</td><td class="num">${r.w}–${r.l}${r.t?'–'+r.t:''}</td><td class="num">${fmt(r.wk)}</td><td class="num">${fmt(r.pf)}</td><td>${st}</td></tr>`;
   });
   $('standings').innerHTML = rows;
   $('st-note').textContent = mode==='proj'
@@ -258,11 +295,11 @@ function renderStandings(){
   const pts = o => { const g = data.games.find(g => g.a.owner===o || g.b.owner===o); const s = g.a.owner===o ? g.a : g.b; return mode==='proj' ? s.proj : s.pts; };
   const live = o => { const g = data.games.find(g => g.a.owner===o || g.b.owner===o); const s = g.a.owner===o ? g.a : g.b; return s.pts; };
   const proj = o => { const g = data.games.find(g => g.a.owner===o || g.b.owner===o); const s = g.a.owner===o ? g.a : g.b; return s.proj; };
-  let t = `<h3>The points race (season PF + Week 14)</h3><table><tr><th>Owner</th><th class="num">Through Wk 13</th><th class="num">Wk 14 now</th><th class="num">Now total</th><th class="num">Wk 14 live proj</th><th class="num">Proj total</th></tr>`;
+  let t = `<h3>The points race (season PF + Week 14)</h3><div class="tscroll"><table><tr><th>Owner</th><th class="num hide-m">Through Wk 13</th><th class="num">Wk 14 now</th><th class="num">Now total</th><th class="num hide-m">Wk 14 live proj</th><th class="num">Proj total</th></tr>`;
   racers.sort((x,y) => (data.standings[y].pf+pts(y)) - (data.standings[x].pf+pts(x))).forEach(o => {
-    t += `<tr><td><b>${o}</b></td><td class="num">${fmt(data.standings[o].pf)}</td><td class="num">${fmt(live(o))}</td><td class="num">${fmt(data.standings[o].pf+live(o))}</td><td class="num">${fmt(proj(o))}</td><td class="num">${fmt(data.standings[o].pf+proj(o))}</td></tr>`;
+    t += `<tr><td><b>${o}</b></td><td class="num hide-m">${fmt(data.standings[o].pf)}</td><td class="num">${fmt(live(o))}</td><td class="num">${fmt(data.standings[o].pf+live(o))}</td><td class="num hide-m">${fmt(proj(o))}</td><td class="num">${fmt(data.standings[o].pf+proj(o))}</td></tr>`;
   });
-  t += '</table><p class="note">This table decides the 5 vs 6 seed among 7–7 teams and who takes the 6 seed if Mark loses. Wiggy led Mark by 7.38 coming in; a Mark win makes it moot for him. Jay trails both by 48+ and is only in with a win.</p>';
+  t += '</table></div><p class="note">This table decides the 5 vs 6 seed among 7–7 teams and who takes the 6 seed if Mark loses. Wiggy led Mark by 7.38 coming in; a Mark win makes it moot for him. Jay trails both by 48+ and is only in with a win.</p>';
   $('pfrace').innerHTML = t;
 }
 
