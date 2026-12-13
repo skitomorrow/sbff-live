@@ -117,11 +117,11 @@ footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px 
 <div class="wrap">
 <p class="eyebrow">SBFF · 2026 · Regular-season finale</p>
 <h1>Week 14 <span>Live</span> Playoff Tracker</h1>
-<p class="sub">Five games, six playoff spots, three teams fighting for two of them. Scores and Yahoo projections are pulled every two minutes and the page updates itself; no reload needed. Every owner's clinch conditions below are exact: all remaining outcomes are enumerated each refresh.</p>
+<p class="sub">Five games, six playoff spots, three teams fighting for two of them. Scores and live projections are pulled every two minutes and the page updates itself; no reload needed. Every owner's clinch conditions are exact: all remaining outcomes are enumerated each refresh.</p>
 <div id="err"></div>
 <div class="bar">
   <span><span class="dot" id="dot"></span><span id="updated">Loading…</span></span>
-  <span class="toggle" role="group" aria-label="Points basis"><button id="b-proj" class="on">Yahoo projections</button><button id="b-live">If it ended now</button></span>
+  <span class="toggle" role="group" aria-label="Points basis"><button id="b-proj" class="on">Live projections</button><button id="b-live">If it ended now</button></span>
   <span><span id="next">next refresh —</span> · <a href="#" id="now" style="color:var(--amber-ink)">refresh now</a></span>
 </div>
 
@@ -135,7 +135,7 @@ footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px 
 <section>
 <h2>The Games</h2>
 <div class="games" id="games"></div>
-<p class="note">Bar = Yahoo live win probability. Players: done / in progress / yet to play among the starters. Game state is from the NFL schedule clock; a few minutes either side of a final can lag.</p>
+<p class="note">Bar = Yahoo live win probability. Live proj = points scored so far plus, for each starter still playing, a share of his FantasyPros projection scaled to the game clock, plus full projections for starters yet to kick off. It tracks Yahoo's live projection within a few points. Open Starters for the per-player view (score → live projection).</p>
 </section>
 
 <section>
@@ -153,7 +153,7 @@ footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px 
 </ol>
 </section>
 
-<footer>Scores, projections and win probability: Yahoo Fantasy. NFL game clock: nflverse schedule. Points tiebreaks in the “projections” view use Yahoo's projected weekly totals; the “if it ended now” view uses points on the board. Both views agree once every game is final.</footer>
+<footer>Scores and win probability: Yahoo Fantasy. Player projections: FantasyPros. Game clocks: ESPN. Points tiebreaks in the “live projections” view use the live projected totals; the “if it ended now” view uses points on the board. Both views agree once every game is final.</footer>
 </div>
 
 <script>
@@ -225,9 +225,9 @@ function renderGames(){
     const state = g.decided ? '<span class="tag">Final</span>' : '<span class="tag live">Live</span>';
     const plead = a.proj>b.proj ? 'a' : b.proj>a.proj ? 'b' : '';
     const side = (s, isLead, isPLead) => `<div class="row"><div class="who">${esc(s.owner)}<small>${esc(s.team)}</small></div><div class="score ${isLead?'lead':''}">${fmt(s.pts)}</div><div class="score proj ${isPLead?'lead':''}">${fmt(s.proj)}</div></div>`;
-    const starters = r => r ? r.starters.map(p => `<div class="${p.game}"><span class="slot">${esc(p.slot)}</span><span>${esc(p.name)}${p.inj?'<span class="inj">'+esc(p.inj)+'</span>':''} <span class="slot">${esc(p.nfl)} ${esc(p.opp)}</span></span><span class="p">${p.game==='upcoming'?'—':fmt(p.pts)}</span></div>`).join('') : '';
+    const starters = r => r ? r.starters.map(p => `<div class="${p.game}"><span class="slot">${esc(p.slot)}</span><span>${esc(p.name)}${p.inj?'<span class="inj">'+esc(p.inj)+'</span>':''} <span class="slot">${esc(p.nfl)} ${esc(p.opp)}${p.game==='live' && p.clock ? ' · '+esc(p.clock) : ''}</span></span><span class="p">${p.game==='final' ? fmt(p.pts) : p.game==='bye' ? '—' : fmt(p.pts)+' <span class="slot">→ '+fmt(p.live_proj)+'</span>'}</span></div>`).join('') : '';
     return `<div class="game">
-      <div class="hdr"><span style="text-align:left">${g.decided ? 'Final' : 'Matchup'}</span><span>Live</span><span>Projected</span></div>
+      <div class="hdr"><span style="text-align:left">${g.decided ? 'Final' : 'Matchup'}</span><span>Live</span><span>Live proj</span></div>
       ${side(a, lead==='a', plead==='a')}${side(b, lead==='b', plead==='b')}
       <div class="wp"><i style="width:${wpa}%"></i></div>
       <div class="meta"><span>${esc(a.owner)} ${wpa}%</span>${state}<span>${100-wpa}% ${esc(b.owner)}</span></div>
@@ -240,7 +240,7 @@ function renderGames(){
 
 function renderStandings(){
   const view = data['view_'+mode], scen = data['scen_'+mode];
-  $('st-title').textContent = mode==='proj' ? 'Standings if Yahoo projections hold' : 'Standings if every game ended now';
+  $('st-title').textContent = mode==='proj' ? 'Standings if live projections hold' : 'Standings if every game ended now';
   let rows = `<tr><th>Seed</th><th>Owner</th><th>Team</th><th class="num">W–L</th><th class="num">Wk 14</th><th class="num">PF</th><th>Status</th></tr>`;
   view.forEach((r,i) => {
     const s = scen[r.owner];
@@ -250,7 +250,7 @@ function renderStandings(){
   });
   $('standings').innerHTML = rows;
   $('st-note').textContent = mode==='proj'
-    ? 'Winners and points are Yahoo\'s projected weekly totals. Dashed line is the playoff cut. Shaded rows have the bye.'
+    ? 'Winners and points are live projections: points scored plus a clock-weighted share of each remaining starter\'s projection. Dashed line is the playoff cut. Shaded rows have the bye.'
     : 'Winners and points are what is on the board right now. Dashed line is the playoff cut. Shaded rows have the bye.';
 
   // 6-seed points race: the owners who could be left at 7–7 or worse but alive on points
@@ -258,7 +258,7 @@ function renderStandings(){
   const pts = o => { const g = data.games.find(g => g.a.owner===o || g.b.owner===o); const s = g.a.owner===o ? g.a : g.b; return mode==='proj' ? s.proj : s.pts; };
   const live = o => { const g = data.games.find(g => g.a.owner===o || g.b.owner===o); const s = g.a.owner===o ? g.a : g.b; return s.pts; };
   const proj = o => { const g = data.games.find(g => g.a.owner===o || g.b.owner===o); const s = g.a.owner===o ? g.a : g.b; return s.proj; };
-  let t = `<h3>The points race (season PF + Week 14)</h3><table><tr><th>Owner</th><th class="num">Through Wk 13</th><th class="num">Wk 14 now</th><th class="num">Now total</th><th class="num">Wk 14 proj</th><th class="num">Proj total</th></tr>`;
+  let t = `<h3>The points race (season PF + Week 14)</h3><table><tr><th>Owner</th><th class="num">Through Wk 13</th><th class="num">Wk 14 now</th><th class="num">Now total</th><th class="num">Wk 14 live proj</th><th class="num">Proj total</th></tr>`;
   racers.sort((x,y) => (data.standings[y].pf+pts(y)) - (data.standings[x].pf+pts(x))).forEach(o => {
     t += `<tr><td><b>${o}</b></td><td class="num">${fmt(data.standings[o].pf)}</td><td class="num">${fmt(live(o))}</td><td class="num">${fmt(data.standings[o].pf+live(o))}</td><td class="num">${fmt(proj(o))}</td><td class="num">${fmt(data.standings[o].pf+proj(o))}</td></tr>`;
   });
@@ -269,7 +269,7 @@ function renderStandings(){
 function kick(iso){ return new Date(iso).toLocaleTimeString([], {hour:'numeric', minute:'2-digit'}); }
 function leftList(side){
   if(!side.left || !side.left.length) return 'nobody left to play';
-  return side.left.map(p => `${esc(p.name)} (${esc(p.nfl)}${p.game==='live' ? ', live' : ', ' + kick(p.kickoff)})`).join(', ');
+  return side.left.map(p => `${esc(p.name)} (${esc(p.nfl)}${p.game==='live' ? ', live ' + fmt(p.pts) + ' → ' + fmt(p.live_proj) : ', ' + kick(p.kickoff) + ', proj ' + fmt(p.live_proj)})`).join(', ');
 }
 function gameMath(o, it){
   const g = data.games.find(x => x.id === it.game); if(!g) return '';
@@ -284,7 +284,7 @@ function gameMath(o, it){
   const need = m>=0
     ? `${esc(L.owner)}'s remaining players must outscore ${esc(W.owner)}'s by more than ${fmt(Math.abs(m))} to flip it.`
     : `${esc(W.owner)}'s remaining players must outscore ${esc(L.owner)}'s by more than ${fmt(Math.abs(m))}.`;
-  const projTxt = `Yahoo expects ${esc(W.owner)} +${fmt(W.proj_left)} and ${esc(L.owner)} +${fmt(L.proj_left)} the rest of the way → ${pm>=0 ? esc(W.owner) : esc(L.owner)} by ${fmt(Math.abs(pm))}.`;
+  const projTxt = `Live projection: ${esc(W.owner)} +${fmt(W.proj_left)} and ${esc(L.owner)} +${fmt(L.proj_left)} still to come → ${pm>=0 ? esc(W.owner) : esc(L.owner)} by ${fmt(Math.abs(pm))}.`;
   return `<div class="m">${head} ${lead} <span class="mono">${fmt(W.pts)}–${fmt(L.pts)} (${m>=0?'+':'−'}${fmt(Math.abs(m))})</span>. ${projTxt}
     <span class="left"><b>${esc(W.owner)}</b> left: ${leftList(W)}</span>
     <span class="left"><b>${esc(L.owner)}</b> left: ${leftList(L)}</span>
