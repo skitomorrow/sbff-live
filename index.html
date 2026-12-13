@@ -117,12 +117,12 @@ footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px 
 <div class="wrap">
 <p class="eyebrow">SBFF · 2026 · Regular-season finale</p>
 <h1>Week 14 <span>Live</span> Playoff Tracker</h1>
-<p class="sub">Five games, six playoff spots, three teams fighting for two of them. Scores and Yahoo projections refresh every five minutes. Every owner's clinch conditions below are exact: all remaining outcomes are enumerated each refresh.</p>
+<p class="sub">Five games, six playoff spots, three teams fighting for two of them. Scores and Yahoo projections are pulled every two minutes and the page updates itself; no reload needed. Every owner's clinch conditions below are exact: all remaining outcomes are enumerated each refresh.</p>
 <div id="err"></div>
 <div class="bar">
   <span><span class="dot" id="dot"></span><span id="updated">Loading…</span></span>
   <span class="toggle" role="group" aria-label="Points basis"><button id="b-proj" class="on">Yahoo projections</button><button id="b-live">If it ended now</button></span>
-  <span id="next">next refresh —</span>
+  <span><span id="next">next refresh —</span> · <a href="#" id="now" style="color:var(--amber-ink)">refresh now</a></span>
 </div>
 
 <section>
@@ -157,7 +157,7 @@ footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px 
 </div>
 
 <script>
-const REFRESH = 5*60*1000;
+const REFRESH = 2*60*1000;
 let data = null, mode = 'proj', nextAt = 0;
 const $ = id => document.getElementById(id);
 const fmt = n => (Math.round(n*100)/100).toFixed(2);
@@ -340,6 +340,7 @@ function render(){
   $('dot').style.animation = allFinal ? 'none' : '';
 }
 
+$('now').onclick = e => { e.preventDefault(); load(); };
 $('b-proj').onclick = () => { mode='proj'; $('b-proj').classList.add('on'); $('b-live').classList.remove('on'); render(); };
 $('b-live').onclick = () => { mode='live'; $('b-live').classList.add('on'); $('b-proj').classList.remove('on'); render(); };
 load();
