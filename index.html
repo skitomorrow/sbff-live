@@ -97,6 +97,12 @@ summary{cursor:pointer;font-family:var(--mono);font-size:12px;color:var(--ink-3)
 .seed{font-family:var(--disp);font-weight:700;font-size:19px;color:var(--ink);text-align:center;border:1px solid var(--line);line-height:1.25}
 .seed.in{background:var(--field);color:var(--field-ink);border-color:var(--field-ink)}
 .seed.byeseed{background:var(--amber-soft);color:var(--amber-ink);border-color:var(--amber)}
+.math{margin-top:10px;border-top:1px solid var(--line-2);padding-top:8px;display:grid;gap:8px}
+.math .m{font-size:14px;color:var(--ink-2);line-height:1.45}
+.math .m b{color:var(--ink);font-weight:600}
+.math .m .mono{font-family:var(--mono);font-size:12.5px}
+.math .m .left{display:block;font-size:13px;color:var(--ink-3);margin-top:2px}
+.math .m .need{display:block;margin-top:3px;color:var(--amber-ink)}
 .rules ol{margin:0;padding-left:1.2em;display:grid;gap:5px;font-size:15px}
 .rules b{font-weight:600}
 .pfrace{margin-top:12px}
@@ -117,16 +123,16 @@ footer{font-family:var(--mono);font-size:12px;color:var(--ink-3);border-top:1px 
 </div>
 
 <section>
-<h2>The Games</h2>
-<div class="games" id="games"></div>
-<p class="note">Bar = Yahoo live win probability. Players: done / in progress / yet to play among the starters. Game state is from the NFL schedule clock; a few minutes either side of a final can lag.</p>
-</section>
-
-<section>
 <h2 id="st-title">Standings if projections hold</h2>
 <table id="standings"></table>
 <p class="note" id="st-note"></p>
 <div class="pfrace" id="pfrace"></div>
+</section>
+
+<section>
+<h2>The Games</h2>
+<div class="games" id="games"></div>
+<p class="note">Bar = Yahoo live win probability. Players: done / in progress / yet to play among the starters. Game state is from the NFL schedule clock; a few minutes either side of a final can lag.</p>
 </section>
 
 <section>
@@ -251,6 +257,42 @@ function renderStandings(){
   $('pfrace').innerHTML = t;
 }
 
+function kick(iso){ return new Date(iso).toLocaleTimeString([], {hour:'numeric', minute:'2-digit'}); }
+function leftList(side){
+  if(!side.left || !side.left.length) return 'nobody left to play';
+  return side.left.map(p => `${esc(p.name)} (${esc(p.nfl)}${p.game==='live' ? ', live' : ', ' + kick(p.kickoff)})`).join(', ');
+}
+function gameMath(o, it){
+  const g = data.games.find(x => x.id === it.game); if(!g) return '';
+  const W = it.want==='b' ? g.b : g.a, L = it.want==='b' ? g.a : g.b;
+  const m = W.pts - L.pts, pm = (W.pts + W.proj_left) - (L.pts + L.proj_left);
+  if(g.decided){
+    const win = g.decided==='a' ? g.a : g.b, lose = g.decided==='a' ? g.b : g.a;
+    return `<div class="m"><b>Final:</b> ${esc(win.owner)} beat ${esc(lose.owner)} ${fmt(win.pts)}–${fmt(lose.pts)}.</div>`;
+  }
+  const lead = m>0 ? `${esc(W.owner)} leads ${esc(L.owner)}` : m<0 ? `${esc(W.owner)} trails ${esc(L.owner)}` : `${esc(W.owner)} and ${esc(L.owner)} are tied`;
+  const head = it.own ? `<b>${esc(W.owner)}–${esc(L.owner)}.</b>` : it.want==='either' ? `<b>${esc(g.a.owner)}–${esc(g.b.owner)}</b> (seed only).` : `<b>Needs ${esc(W.owner)} over ${esc(L.owner)}.</b>`;
+  const need = m>=0
+    ? `${esc(L.owner)}'s remaining players must outscore ${esc(W.owner)}'s by more than ${fmt(Math.abs(m))} to flip it.`
+    : `${esc(W.owner)}'s remaining players must outscore ${esc(L.owner)}'s by more than ${fmt(Math.abs(m))}.`;
+  const projTxt = `Yahoo expects ${esc(W.owner)} +${fmt(W.proj_left)} and ${esc(L.owner)} +${fmt(L.proj_left)} the rest of the way → ${pm>=0 ? esc(W.owner) : esc(L.owner)} by ${fmt(Math.abs(pm))}.`;
+  return `<div class="m">${head} ${lead} <span class="mono">${fmt(W.pts)}–${fmt(L.pts)} (${m>=0?'+':'−'}${fmt(Math.abs(m))})</span>. ${projTxt}
+    <span class="left"><b>${esc(W.owner)}</b> left: ${leftList(W)}</span>
+    <span class="left"><b>${esc(L.owner)}</b> left: ${leftList(L)}</span>
+    <span class="need">${need}</span></div>`;
+}
+function pfMath(o){
+  const racers = ['Andre','Wiggy','Mark','Jay'];
+  if(!racers.includes(o)) return '';
+  const side = x => { const g = data.games.find(g => g.a.owner===x || g.b.owner===x); return g.a.owner===x ? g.a : g.b; };
+  const tot = x => data.standings[x].pf + side(x).pts;
+  const ptot = x => data.standings[x].pf + side(x).proj;
+  const rows = racers.filter(x => x!==o).map(x => {
+    const d = tot(o) - tot(x), pd = ptot(o) - ptot(x);
+    return `<span class="left"><b>vs ${esc(x)}:</b> ${d>=0?'ahead':'behind'} by ${fmt(Math.abs(d))} on points right now; projected ${pd>=0?'ahead':'behind'} by ${fmt(Math.abs(pd))} (${esc(o)} +${fmt(side(o).proj_left)} left, ${esc(x)} +${fmt(side(x).proj_left)} left).</span>`;
+  }).join('');
+  return `<div class="m"><b>Points race</b> (season total through this week; decides 5 vs 6 and the 6 seed).${rows}</div>`;
+}
 function renderCards(){
   const scen = data['scen_'+mode];
   const order = data['view_'+mode].map(r => r.owner);
@@ -276,6 +318,7 @@ function renderCards(){
         <p class="needs">${s.status==='clinched' ? '<b>In.</b>' : s.status==='out' ? '<b>Out.</b>' : '<b>In if:</b> '+needsHTML(s.in_if)}</p>
         ${bye}
         ${s.seeds.length ? `<ul class="seedlist">${seeds}</ul>` : ''}
+        ${(s.interests && s.interests.length) ? `<div class="math"><h3>Live math</h3>${s.interests.map(it => gameMath(o, it)).join('')}${s.status!=='out' ? pfMath(o) : ''}</div>` : ''}
         ${(s.status!=='clinched' || s.seeds.length>1) ? `<p style="color:var(--ink-2);font-size:14.5px;margin-top:10px">${roots[o]||''}</p>` : ''}
       </div></div>`;
   }).join('');

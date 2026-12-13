@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-13T19:40:18.028475+00:00",
+"updated": "2026-12-13T19:40:30.286723+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -11,7 +11,110 @@
 "team": "Multi-Agentic Swarm",
 "pts": 66.46,
 "proj": 129.28,
-"wp": 0.79
+"wp": 0.79,
+"left": [
+{
+"name": "Cam Ward",
+"pos": "QB",
+"nfl": "TEN",
+"opp": "@DET",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "QB",
+"inj": ""
+},
+{
+"name": "Jonah Coleman",
+"pos": "RB",
+"nfl": "DEN",
+"opp": "@NYJ",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Jonathan Taylor",
+"pos": "RB",
+"nfl": "IND",
+"opp": "@PHI",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Drake London",
+"pos": "WR",
+"nfl": "ATL",
+"opp": "@CLE",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Tetairoa McMillan",
+"pos": "WR",
+"nfl": "CAR",
+"opp": "vs NO",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Sam LaPorta",
+"pos": "TE",
+"nfl": "DET",
+"opp": "vs TEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "TE",
+"inj": ""
+},
+{
+"name": "Ashton Jeanty",
+"pos": "RB",
+"nfl": "LV",
+"opp": "vs LAC",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:05:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "Anthony Richardson Sr.",
+"pos": "QB",
+"nfl": "IND",
+"opp": "@PHI",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "Q/W/R/T",
+"inj": ""
+},
+{
+"name": "Matt Gay",
+"pos": "K",
+"nfl": "LV",
+"opp": "vs LAC",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:05:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Panthers",
+"pos": "DEF",
+"nfl": "CAR",
+"opp": "vs NO",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 62.82
 },
 "b": {
 "owner": "Mark",
@@ -19,7 +122,90 @@
 "team": "Set it & Forget it",
 "pts": 57.42,
 "proj": 122.23,
-"wp": 0.20999999999999996
+"wp": 0.20999999999999996,
+"left": [
+{
+"name": "Joe Milton",
+"pos": "QB",
+"nfl": "PHI",
+"opp": "vs IND",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "QB",
+"inj": ""
+},
+{
+"name": "Chuba Hubbard",
+"pos": "RB",
+"nfl": "CAR",
+"opp": "vs NO",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Bijan Robinson",
+"pos": "RB",
+"nfl": "ATL",
+"opp": "@CLE",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Stefon Diggs",
+"pos": "WR",
+"nfl": "WAS",
+"opp": "vs HOU",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Josh Downs",
+"pos": "WR",
+"nfl": "KC",
+"opp": "@CIN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Tony Pollard",
+"pos": "RB",
+"nfl": "TEN",
+"opp": "@DET",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "Eddy Pineiro",
+"pos": "K",
+"nfl": "SF",
+"opp": "vs LA",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Lions",
+"pos": "DEF",
+"nfl": "DET",
+"opp": "vs TEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 64.81
 },
 "decided": null,
 "id": "g0"
@@ -32,7 +218,100 @@
 "team": "Firesale",
 "pts": 37.02,
 "proj": 122.33,
-"wp": 0.51
+"wp": 0.51,
+"left": [
+{
+"name": "Breece Hall",
+"pos": "RB",
+"nfl": "NYJ",
+"opp": "vs DEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Cam Skattebo",
+"pos": "RB",
+"nfl": "NYG",
+"opp": "@SEA",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Rome Odunze",
+"pos": "WR",
+"nfl": "CHI",
+"opp": "@MIA",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Nico Collins",
+"pos": "WR",
+"nfl": "HOU",
+"opp": "@WAS",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Travis Kelce",
+"pos": "TE",
+"nfl": "KC",
+"opp": "@CIN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "TE",
+"inj": ""
+},
+{
+"name": "Jaxon Smith-Njigba",
+"pos": "WR",
+"nfl": "SEA",
+"opp": "vs NYG",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "Jordan Love",
+"pos": "QB",
+"nfl": "GB",
+"opp": "vs BUF",
+"game": "upcoming",
+"kickoff": "2026-12-14T01:20:00+00:00",
+"slot": "Q/W/R/T",
+"inj": ""
+},
+{
+"name": "Tyler Bass",
+"pos": "K",
+"nfl": "BUF",
+"opp": "@GB",
+"game": "upcoming",
+"kickoff": "2026-12-14T01:20:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Ravens",
+"pos": "DEF",
+"nfl": "BAL",
+"opp": "vs TB",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 85.31
 },
 "b": {
 "owner": "Andre",
@@ -40,7 +319,100 @@
 "team": "Master Shraders Cook Clan",
 "pts": 34.86,
 "proj": 119.51,
-"wp": 0.49
+"wp": 0.49,
+"left": [
+{
+"name": "Brock Purdy",
+"pos": "QB",
+"nfl": "SF",
+"opp": "vs LA",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "QB",
+"inj": ""
+},
+{
+"name": "James Cook III",
+"pos": "RB",
+"nfl": "BUF",
+"opp": "@GB",
+"game": "upcoming",
+"kickoff": "2026-12-14T01:20:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Woody Marks",
+"pos": "RB",
+"nfl": "HOU",
+"opp": "@WAS",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Christian Watson",
+"pos": "WR",
+"nfl": "GB",
+"opp": "vs BUF",
+"game": "upcoming",
+"kickoff": "2026-12-14T01:20:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Darren Waller",
+"pos": "TE",
+"nfl": "CAR",
+"opp": "vs NO",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "TE",
+"inj": "O"
+},
+{
+"name": "Braelon Allen",
+"pos": "RB",
+"nfl": "NYJ",
+"opp": "vs DEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "C.J. Stroud",
+"pos": "QB",
+"nfl": "HOU",
+"opp": "@WAS",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "Q/W/R/T",
+"inj": ""
+},
+{
+"name": "Spencer Shrader",
+"pos": "K",
+"nfl": "IND",
+"opp": "@PHI",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Seahawks",
+"pos": "DEF",
+"nfl": "SEA",
+"opp": "vs NYG",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 84.65
 },
 "decided": null,
 "id": "g1"
@@ -53,7 +425,100 @@
 "team": "No FNG way",
 "pts": 52.94,
 "proj": 127.23,
-"wp": 0.6
+"wp": 0.6,
+"left": [
+{
+"name": "Jared Goff",
+"pos": "QB",
+"nfl": "DET",
+"opp": "vs TEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "QB",
+"inj": ""
+},
+{
+"name": "Jaylen Warren",
+"pos": "RB",
+"nfl": "PIT",
+"opp": "@JAX",
+"game": "upcoming",
+"kickoff": "2026-12-15T01:15:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Dylan Sampson",
+"pos": "RB",
+"nfl": "CLE",
+"opp": "vs ATL",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Mike Evans",
+"pos": "WR",
+"nfl": "SF",
+"opp": "vs LA",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "WR",
+"inj": "Q"
+},
+{
+"name": "Zay Flowers",
+"pos": "WR",
+"nfl": "BAL",
+"opp": "vs TB",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "George Kittle",
+"pos": "TE",
+"nfl": "SF",
+"opp": "vs LA",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "TE",
+"inj": ""
+},
+{
+"name": "Konata Mumpfield",
+"pos": "WR",
+"nfl": "LA",
+"opp": "@SF",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "Ka'imi Fairbairn",
+"pos": "K",
+"nfl": "HOU",
+"opp": "@WAS",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Broncos",
+"pos": "DEF",
+"nfl": "DEN",
+"opp": "@NYJ",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 74.29
 },
 "b": {
 "owner": "Tino",
@@ -61,7 +526,110 @@
 "team": "All Barkley No Bite",
 "pts": 19.58,
 "proj": 123.56,
-"wp": 0.4
+"wp": 0.4,
+"left": [
+{
+"name": "Trevor Lawrence",
+"pos": "QB",
+"nfl": "JAX",
+"opp": "vs PIT",
+"game": "upcoming",
+"kickoff": "2026-12-15T01:15:00+00:00",
+"slot": "QB",
+"inj": ""
+},
+{
+"name": "Blake Corum",
+"pos": "RB",
+"nfl": "LA",
+"opp": "@SF",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Travis Etienne Jr.",
+"pos": "RB",
+"nfl": "NO",
+"opp": "@CAR",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "DeVonta Smith",
+"pos": "WR",
+"nfl": "PHI",
+"opp": "vs IND",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Ladd McConkey",
+"pos": "WR",
+"nfl": "LAC",
+"opp": "@LV",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:05:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Chig Okonkwo",
+"pos": "TE",
+"nfl": "WAS",
+"opp": "vs HOU",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "TE",
+"inj": ""
+},
+{
+"name": "Saquon Barkley",
+"pos": "RB",
+"nfl": "PHI",
+"opp": "vs IND",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "Joe Burrow",
+"pos": "QB",
+"nfl": "CIN",
+"opp": "vs KC",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "Q/W/R/T",
+"inj": ""
+},
+{
+"name": "Jason Myers",
+"pos": "K",
+"nfl": "SEA",
+"opp": "vs NYG",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Jaguars",
+"pos": "DEF",
+"nfl": "JAX",
+"opp": "vs PIT",
+"game": "upcoming",
+"kickoff": "2026-12-15T01:15:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 103.98
 },
 "decided": null,
 "id": "g2"
@@ -74,7 +642,100 @@
 "team": "I May Field a Good Team in '27",
 "pts": 57.2,
 "proj": 118.07,
-"wp": 0.49
+"wp": 0.49,
+"left": [
+{
+"name": "Jayden Daniels",
+"pos": "QB",
+"nfl": "WAS",
+"opp": "vs HOU",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "QB",
+"inj": ""
+},
+{
+"name": "RJ Harvey",
+"pos": "RB",
+"nfl": "DEN",
+"opp": "@NYJ",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Malik Nabers",
+"pos": "WR",
+"nfl": "NYG",
+"opp": "@SEA",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Carnell Tate",
+"pos": "WR",
+"nfl": "TEN",
+"opp": "@DET",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Brock Bowers",
+"pos": "TE",
+"nfl": "LV",
+"opp": "vs LAC",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:05:00+00:00",
+"slot": "TE",
+"inj": "Q"
+},
+{
+"name": "Jameson Williams",
+"pos": "WR",
+"nfl": "DET",
+"opp": "vs TEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "Baker Mayfield",
+"pos": "QB",
+"nfl": "TB",
+"opp": "@BAL",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "Q/W/R/T",
+"inj": ""
+},
+{
+"name": "Dominic Zvada",
+"pos": "K",
+"nfl": "NYG",
+"opp": "@SEA",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Bears",
+"pos": "DEF",
+"nfl": "CHI",
+"opp": "@MIA",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 60.87
 },
 "b": {
 "owner": "Wiggy",
@@ -82,7 +743,110 @@
 "team": "Good as Golden",
 "pts": 48.94,
 "proj": 133.78,
-"wp": 0.51
+"wp": 0.51,
+"left": [
+{
+"name": "Caleb Williams",
+"pos": "QB",
+"nfl": "CHI",
+"opp": "@MIA",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "QB",
+"inj": ""
+},
+{
+"name": "Zach Charbonnet",
+"pos": "RB",
+"nfl": "SEA",
+"opp": "vs NYG",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Kenneth Walker III",
+"pos": "RB",
+"nfl": "KC",
+"opp": "@CIN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Matthew Golden",
+"pos": "WR",
+"nfl": "GB",
+"opp": "vs BUF",
+"game": "upcoming",
+"kickoff": "2026-12-14T01:20:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Tee Higgins",
+"pos": "WR",
+"nfl": "CIN",
+"opp": "vs KC",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Tyler Warren",
+"pos": "TE",
+"nfl": "IND",
+"opp": "@PHI",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "TE",
+"inj": ""
+},
+{
+"name": "Derrick Henry",
+"pos": "RB",
+"nfl": "BAL",
+"opp": "vs TB",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "Shedeur Sanders",
+"pos": "QB",
+"nfl": "CLE",
+"opp": "vs ATL",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "Q/W/R/T",
+"inj": ""
+},
+{
+"name": "Chase McLaughlin",
+"pos": "K",
+"nfl": "TB",
+"opp": "@BAL",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Buccaneers",
+"pos": "DEF",
+"nfl": "TB",
+"opp": "@BAL",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 84.84
 },
 "decided": null,
 "id": "g3"
@@ -95,7 +859,110 @@
 "team": "Gibbs Loves a Krafty",
 "pts": 57.74,
 "proj": 125.25,
-"wp": 0.29000000000000004
+"wp": 0.29000000000000004,
+"left": [
+{
+"name": "Josh Allen",
+"pos": "QB",
+"nfl": "BUF",
+"opp": "@GB",
+"game": "upcoming",
+"kickoff": "2026-12-14T01:20:00+00:00",
+"slot": "QB",
+"inj": ""
+},
+{
+"name": "Bucky Irving",
+"pos": "RB",
+"nfl": "TB",
+"opp": "@BAL",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Omarion Hampton",
+"pos": "RB",
+"nfl": "LAC",
+"opp": "@LV",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:05:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Chris Olave",
+"pos": "WR",
+"nfl": "NO",
+"opp": "@CAR",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Garrett Wilson",
+"pos": "WR",
+"nfl": "NYJ",
+"opp": "vs DEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Tucker Kraft",
+"pos": "TE",
+"nfl": "GB",
+"opp": "vs BUF",
+"game": "upcoming",
+"kickoff": "2026-12-14T01:20:00+00:00",
+"slot": "TE",
+"inj": ""
+},
+{
+"name": "KC Concepcion Jr.",
+"pos": "WR",
+"nfl": "CLE",
+"opp": "vs ATL",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "Bo Nix",
+"pos": "QB",
+"nfl": "DEN",
+"opp": "@NYJ",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "Q/W/R/T",
+"inj": ""
+},
+{
+"name": "Jake Bates",
+"pos": "K",
+"nfl": "DET",
+"opp": "vs TEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Browns",
+"pos": "DEF",
+"nfl": "CLE",
+"opp": "vs ATL",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 67.51
 },
 "b": {
 "owner": "Jon",
@@ -103,7 +970,110 @@
 "team": "Likely Caff Injuries",
 "pts": 54.78,
 "proj": 148.96,
-"wp": 0.71
+"wp": 0.71,
+"left": [
+{
+"name": "Patrick Mahomes",
+"pos": "QB",
+"nfl": "KC",
+"opp": "@CIN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "QB",
+"inj": ""
+},
+{
+"name": "Christian McCaffrey",
+"pos": "RB",
+"nfl": "SF",
+"opp": "vs LA",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Sione Vaki",
+"pos": "RB",
+"nfl": "DET",
+"opp": "vs TEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "RB",
+"inj": ""
+},
+{
+"name": "Amon-Ra St. Brown",
+"pos": "WR",
+"nfl": "DET",
+"opp": "vs TEN",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Ja'Marr Chase",
+"pos": "WR",
+"nfl": "CIN",
+"opp": "vs KC",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "WR",
+"inj": ""
+},
+{
+"name": "Isaiah Likely",
+"pos": "TE",
+"nfl": "NYG",
+"opp": "@SEA",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:25:00+00:00",
+"slot": "TE",
+"inj": ""
+},
+{
+"name": "Kyle Monangai",
+"pos": "RB",
+"nfl": "CHI",
+"opp": "@MIA",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "W/R/T",
+"inj": ""
+},
+{
+"name": "Bryce Young",
+"pos": "QB",
+"nfl": "CAR",
+"opp": "vs NO",
+"game": "live",
+"kickoff": "2026-12-13T18:00:00+00:00",
+"slot": "Q/W/R/T",
+"inj": ""
+},
+{
+"name": "Cam Little",
+"pos": "K",
+"nfl": "JAX",
+"opp": "vs PIT",
+"game": "upcoming",
+"kickoff": "2026-12-15T01:15:00+00:00",
+"slot": "K",
+"inj": ""
+},
+{
+"name": "Raiders",
+"pos": "DEF",
+"nfl": "LV",
+"opp": "vs LAC",
+"game": "upcoming",
+"kickoff": "2026-12-13T21:05:00+00:00",
+"slot": "DEF",
+"inj": ""
+}
+],
+"proj_left": 94.18
 },
 "decided": null,
 "id": "g4"
@@ -2564,7 +3534,14 @@
 }
 ],
 "best_seed": 1,
-"worst_seed": 1
+"worst_seed": 1,
+"interests": [
+{
+"game": "g2",
+"want": "a",
+"own": true
+}
+]
 },
 "Jon": {
 "n_in": 32,
@@ -2586,7 +3563,14 @@
 }
 ],
 "best_seed": 2,
-"worst_seed": 3
+"worst_seed": 3,
+"interests": [
+{
+"game": "g4",
+"want": "b",
+"own": true
+}
+]
 },
 "Rich": {
 "n_in": 32,
@@ -2608,7 +3592,14 @@
 }
 ],
 "best_seed": 2,
-"worst_seed": 3
+"worst_seed": 3,
+"interests": [
+{
+"game": "g4",
+"want": "a",
+"own": true
+}
+]
 },
 "Andre": {
 "n_in": 32,
@@ -2635,7 +3626,14 @@
 }
 ],
 "best_seed": 4,
-"worst_seed": 6
+"worst_seed": 6,
+"interests": [
+{
+"game": "g1",
+"want": "b",
+"own": true
+}
+]
 },
 "Mark": {
 "n_in": 24,
@@ -2662,7 +3660,19 @@
 }
 ],
 "best_seed": 4,
-"worst_seed": 6
+"worst_seed": 6,
+"interests": [
+{
+"game": "g0",
+"want": "b",
+"own": true
+},
+{
+"game": "g1",
+"want": "b",
+"own": false
+}
+]
 },
 "Jay": {
 "n_in": 16,
@@ -2684,7 +3694,14 @@
 }
 ],
 "best_seed": 4,
-"worst_seed": 5
+"worst_seed": 5,
+"interests": [
+{
+"game": "g1",
+"want": "a",
+"own": true
+}
+]
 },
 "Wiggy": {
 "n_in": 24,
@@ -2706,7 +3723,24 @@
 }
 ],
 "best_seed": 5,
-"worst_seed": 6
+"worst_seed": 6,
+"interests": [
+{
+"game": "g3",
+"want": "b",
+"own": true
+},
+{
+"game": "g0",
+"want": "a",
+"own": false
+},
+{
+"game": "g1",
+"want": "b",
+"own": false
+}
+]
 },
 "Tino": {
 "n_in": 0,
@@ -2717,7 +3751,14 @@
 "bye_n": 0,
 "seeds": [],
 "best_seed": null,
-"worst_seed": null
+"worst_seed": null,
+"interests": [
+{
+"game": "g2",
+"want": "b",
+"own": true
+}
+]
 },
 "Ryan": {
 "n_in": 0,
@@ -2728,7 +3769,14 @@
 "bye_n": 0,
 "seeds": [],
 "best_seed": null,
-"worst_seed": null
+"worst_seed": null,
+"interests": [
+{
+"game": "g0",
+"want": "a",
+"own": true
+}
+]
 },
 "Chris": {
 "n_in": 0,
@@ -2739,7 +3787,14 @@
 "bye_n": 0,
 "seeds": [],
 "best_seed": null,
-"worst_seed": null
+"worst_seed": null,
+"interests": [
+{
+"game": "g3",
+"want": "a",
+"own": true
+}
+]
 }
 },
 "scen_live": {
@@ -2758,7 +3813,14 @@
 }
 ],
 "best_seed": 1,
-"worst_seed": 1
+"worst_seed": 1,
+"interests": [
+{
+"game": "g2",
+"want": "a",
+"own": true
+}
+]
 },
 "Jon": {
 "n_in": 32,
@@ -2780,7 +3842,14 @@
 }
 ],
 "best_seed": 2,
-"worst_seed": 3
+"worst_seed": 3,
+"interests": [
+{
+"game": "g4",
+"want": "b",
+"own": true
+}
+]
 },
 "Rich": {
 "n_in": 32,
@@ -2802,7 +3871,14 @@
 }
 ],
 "best_seed": 2,
-"worst_seed": 3
+"worst_seed": 3,
+"interests": [
+{
+"game": "g4",
+"want": "a",
+"own": true
+}
+]
 },
 "Andre": {
 "n_in": 32,
@@ -2829,7 +3905,14 @@
 }
 ],
 "best_seed": 4,
-"worst_seed": 6
+"worst_seed": 6,
+"interests": [
+{
+"game": "g1",
+"want": "b",
+"own": true
+}
+]
 },
 "Mark": {
 "n_in": 32,
@@ -2856,7 +3939,19 @@
 }
 ],
 "best_seed": 4,
-"worst_seed": 6
+"worst_seed": 6,
+"interests": [
+{
+"game": "g0",
+"want": "b",
+"own": true
+},
+{
+"game": "g1",
+"want": "a",
+"own": false
+}
+]
 },
 "Jay": {
 "n_in": 16,
@@ -2878,7 +3973,14 @@
 }
 ],
 "best_seed": 4,
-"worst_seed": 5
+"worst_seed": 5,
+"interests": [
+{
+"game": "g1",
+"want": "a",
+"own": true
+}
+]
 },
 "Wiggy": {
 "n_in": 16,
@@ -2895,7 +3997,19 @@
 }
 ],
 "best_seed": 6,
-"worst_seed": 6
+"worst_seed": 6,
+"interests": [
+{
+"game": "g3",
+"want": "b",
+"own": true
+},
+{
+"game": "g1",
+"want": "b",
+"own": false
+}
+]
 },
 "Tino": {
 "n_in": 0,
@@ -2906,7 +4020,14 @@
 "bye_n": 0,
 "seeds": [],
 "best_seed": null,
-"worst_seed": null
+"worst_seed": null,
+"interests": [
+{
+"game": "g2",
+"want": "b",
+"own": true
+}
+]
 },
 "Ryan": {
 "n_in": 0,
@@ -2917,7 +4038,14 @@
 "bye_n": 0,
 "seeds": [],
 "best_seed": null,
-"worst_seed": null
+"worst_seed": null,
+"interests": [
+{
+"game": "g0",
+"want": "a",
+"own": true
+}
+]
 },
 "Chris": {
 "n_in": 0,
@@ -2928,7 +4056,14 @@
 "bye_n": 0,
 "seeds": [],
 "best_seed": null,
-"worst_seed": null
+"worst_seed": null,
+"interests": [
+{
+"game": "g3",
+"want": "a",
+"own": true
+}
+]
 }
 }
 }
