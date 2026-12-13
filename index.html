@@ -58,12 +58,15 @@ tr.bye td{background:var(--field)}
 .tag.live{color:var(--live);border-color:var(--live)}
 .games{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px}
 .game{background:var(--panel);border:1px solid var(--line);padding:14px 16px}
-.game .row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:baseline}
+.game .row{display:grid;grid-template-columns:1fr 92px 92px;gap:8px;align-items:baseline}
+.game .hdr{display:grid;grid-template-columns:1fr 92px 92px;gap:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+.game .hdr span{text-align:right}
+.game .score.proj{color:var(--ink-3)}
+.game .score.proj.lead{color:var(--amber-ink)}
 .game .who{font-family:var(--disp);font-size:22px;text-transform:uppercase;font-weight:600;line-height:1.1}
 .game .who small{display:block;font-family:var(--body);font-size:12.5px;color:var(--ink-3);text-transform:none;font-weight:400;letter-spacing:0}
-.game .score{font-family:var(--mono);font-size:26px;font-weight:500;font-variant-numeric:tabular-nums}
+.game .score{font-family:var(--mono);font-size:25px;font-weight:500;font-variant-numeric:tabular-nums;text-align:right}
 .game .score.lead{color:var(--amber-ink)}
-.game .proj{font-family:var(--mono);font-size:12px;color:var(--ink-3);text-align:right}
 .game .wp{height:6px;background:var(--line-2);margin:10px 0 6px;position:relative;overflow:hidden}
 .game .wp i{position:absolute;left:0;top:0;bottom:0;background:var(--amber)}
 .game .meta{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11.5px;color:var(--ink-3)}
@@ -220,10 +223,12 @@ function renderGames(){
     const ra = data.rosters[a.owner], rb = data.rosters[b.owner];
     const cnt = r => r ? `${r.counts.live} live · ${r.counts.upcoming} left` : '';
     const state = g.decided ? '<span class="tag">Final</span>' : '<span class="tag live">Live</span>';
-    const side = (s, isLead) => `<div class="row"><div class="who">${esc(s.owner)}<small>${esc(s.team)}</small></div><div><div class="score ${isLead?'lead':''}">${fmt(s.pts)}</div><div class="proj">proj ${fmt(s.proj)}</div></div></div>`;
+    const plead = a.proj>b.proj ? 'a' : b.proj>a.proj ? 'b' : '';
+    const side = (s, isLead, isPLead) => `<div class="row"><div class="who">${esc(s.owner)}<small>${esc(s.team)}</small></div><div class="score ${isLead?'lead':''}">${fmt(s.pts)}</div><div class="score proj ${isPLead?'lead':''}">${fmt(s.proj)}</div></div>`;
     const starters = r => r ? r.starters.map(p => `<div class="${p.game}"><span class="slot">${esc(p.slot)}</span><span>${esc(p.name)}${p.inj?'<span class="inj">'+esc(p.inj)+'</span>':''} <span class="slot">${esc(p.nfl)} ${esc(p.opp)}</span></span><span class="p">${p.game==='upcoming'?'—':fmt(p.pts)}</span></div>`).join('') : '';
     return `<div class="game">
-      ${side(a, lead==='a')}${side(b, lead==='b')}
+      <div class="hdr"><span style="text-align:left">${g.decided ? 'Final' : 'Matchup'}</span><span>Live</span><span>Projected</span></div>
+      ${side(a, lead==='a', plead==='a')}${side(b, lead==='b', plead==='b')}
       <div class="wp"><i style="width:${wpa}%"></i></div>
       <div class="meta"><span>${esc(a.owner)} ${wpa}%</span>${state}<span>${100-wpa}% ${esc(b.owner)}</span></div>
       <div class="meta" style="margin-top:4px"><span>${cnt(ra)}</span><span>${cnt(rb)}</span></div>
