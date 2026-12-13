@@ -162,13 +162,13 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 
 async function load(){
   try{
-    // raw.githubusercontent ignores query strings (≤5 min CDN cache); Pages honours them but builds lag.
+    // GitHub API serves the file uncached (60 req/hr per IP); raw is the ≤5-min-stale fallback.
     // Fetch both, keep the newest.
     const v = Date.now();
-    const get = u => fetch(u, {cache:'no-store'}).then(r => r.ok ? r.json() : null).catch(() => null);
+    const get = (u, h) => fetch(u, {cache:'no-store', headers: h||{}}).then(r => r.ok ? r.json() : null).catch(() => null);
     const [a, b] = await Promise.all([
-      get('https://raw.githubusercontent.com/skitomorrow/sbff-live/main/data.json?v=' + v),
-      get('data.json?v=' + v)]);
+      get('https://api.github.com/repos/skitomorrow/sbff-live/contents/data.json?ref=data&v=' + v, {Accept:'application/vnd.github.raw+json'}),
+      get('https://raw.githubusercontent.com/skitomorrow/sbff-live/data/data.json?v=' + v)]);
     const cands = [a, b, data].filter(Boolean);
     if(!cands.length) throw new Error('no data source reachable');
     data = cands.sort((x, y) => new Date(y.updated) - new Date(x.updated))[0];
