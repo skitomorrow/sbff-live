@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-13T23:46:54.128135+00:00",
+"updated": "2026-12-13T23:49:02.811939+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -48,7 +48,7 @@
 "team_id": "9",
 "team": "Set it & Forget it",
 "pts": 120.76,
-"proj": 121.97,
+"proj": 121.94,
 "wp": 0.010000000000000009,
 "proj_pre": 122.11,
 "left": [
@@ -62,11 +62,11 @@
 "slot": "K",
 "inj": "",
 "pts": 12.3,
-"live_proj": 13.51,
-"clock": "9:51 - 4th"
+"live_proj": 13.48,
+"clock": "9:36 - 4th"
 }
 ],
-"proj_left": 1.21
+"proj_left": 1.18
 },
 "decided": null,
 "id": "g0"
@@ -78,7 +78,7 @@
 "team_id": "2",
 "team": "Firesale",
 "pts": 91.92,
-"proj": 124.08,
+"proj": 124.01,
 "wp": 0.77,
 "proj_pre": 122.55,
 "left": [
@@ -92,8 +92,8 @@
 "slot": "RB",
 "inj": "",
 "pts": 4.2,
-"live_proj": 6.12,
-"clock": "15:00 - 4th"
+"live_proj": 6.1,
+"clock": "14:51 - 4th"
 },
 {
 "name": "Jaxon Smith-Njigba",
@@ -105,8 +105,8 @@
 "slot": "W/R/T",
 "inj": "",
 "pts": 23.2,
-"live_proj": 27.59,
-"clock": "15:00 - 4th"
+"live_proj": 27.54,
+"clock": "14:51 - 4th"
 },
 {
 "name": "Jordan Love",
@@ -135,14 +135,14 @@
 "clock": "12/13 - 8:20 PM EST"
 }
 ],
-"proj_left": 32.16
+"proj_left": 32.09
 },
 "b": {
 "owner": "Andre",
 "team_id": "3",
 "team": "Master Shraders Cook Clan",
 "pts": 78.9,
-"proj": 113.49,
+"proj": 113.39,
 "wp": 0.22999999999999998,
 "proj_pre": 119.68,
 "left": [
@@ -156,8 +156,8 @@
 "slot": "QB",
 "inj": "",
 "pts": 19.14,
-"live_proj": 22.38,
-"clock": "9:51 - 4th"
+"live_proj": 22.3,
+"clock": "9:36 - 4th"
 },
 {
 "name": "James Cook III",
@@ -195,11 +195,11 @@
 "slot": "DEF",
 "inj": "",
 "pts": 13.0,
-"live_proj": 15.04,
-"clock": "15:00 - 4th"
+"live_proj": 15.02,
+"clock": "14:51 - 4th"
 }
 ],
-"proj_left": 34.59
+"proj_left": 34.49
 },
 "decided": null,
 "id": "g1"
@@ -211,7 +211,7 @@
 "team_id": "4",
 "team": "No FNG way",
 "pts": 97.48,
-"proj": 114.63,
+"proj": 114.49,
 "wp": 0.76,
 "proj_pre": 127.21,
 "left": [
@@ -238,8 +238,8 @@
 "slot": "WR",
 "inj": "",
 "pts": 2.3,
-"live_proj": 4.15,
-"clock": "9:51 - 4th"
+"live_proj": 4.1,
+"clock": "9:36 - 4th"
 },
 {
 "name": "George Kittle",
@@ -251,8 +251,8 @@
 "slot": "TE",
 "inj": "",
 "pts": 9.5,
-"live_proj": 11.35,
-"clock": "9:51 - 4th"
+"live_proj": 11.3,
+"clock": "9:36 - 4th"
 },
 {
 "name": "Konata Mumpfield",
@@ -264,18 +264,18 @@
 "slot": "W/R/T",
 "inj": "",
 "pts": 1.4,
-"live_proj": 2.83,
-"clock": "9:51 - 4th"
+"live_proj": 2.79,
+"clock": "9:36 - 4th"
 }
 ],
-"proj_left": 17.15
+"proj_left": 17.01
 },
 "b": {
 "owner": "Tino",
 "team_id": "10",
 "team": "All Barkley No Bite",
 "pts": 69.68,
-"proj": 98.41,
+"proj": 98.32,
 "wp": 0.24,
 "proj_pre": 124.47,
 "left": [
@@ -302,8 +302,8 @@
 "slot": "RB",
 "inj": "",
 "pts": 11.3,
-"live_proj": 13.7,
-"clock": "9:51 - 4th"
+"live_proj": 13.63,
+"clock": "9:36 - 4th"
 },
 {
 "name": "Ladd McConkey",
@@ -328,8 +328,8 @@
 "slot": "K",
 "inj": "",
 "pts": 7.0,
-"live_proj": 9.04,
-"clock": "15:00 - 4th"
+"live_proj": 9.02,
+"clock": "14:51 - 4th"
 },
 {
 "name": "Jaguars",
@@ -345,7 +345,7 @@
 "clock": "12/14 - 8:15 PM EST"
 }
 ],
-"proj_left": 28.73
+"proj_left": 28.64
 },
 "decided": null,
 "id": "g2"
@@ -357,7 +357,7 @@
 "team_id": "5",
 "team": "I May Field a Good Team in '27",
 "pts": 137.2,
-"proj": 142.6,
+"proj": 142.55,
 "wp": 0.98,
 "proj_pre": 118.13,
 "left": [
@@ -371,8 +371,8 @@
 "slot": "WR",
 "inj": "",
 "pts": 7.3,
-"live_proj": 9.87,
-"clock": "15:00 - 4th"
+"live_proj": 9.84,
+"clock": "14:51 - 4th"
 },
 {
 "name": "Brock Bowers",
@@ -397,18 +397,18 @@
 "slot": "K",
 "inj": "",
 "pts": 2.5,
-"live_proj": 4.05,
-"clock": "15:00 - 4th"
+"live_proj": 4.03,
+"clock": "14:51 - 4th"
 }
 ],
-"proj_left": 5.4
+"proj_left": 5.35
 },
 "b": {
 "owner": "Wiggy",
 "team_id": "8",
 "team": "Good as Golden",
 "pts": 90.08,
-"proj": 107.58,
+"proj": 107.54,
 "wp": 0.020000000000000018,
 "proj_pre": 133.9,
 "left": [
@@ -422,8 +422,8 @@
 "slot": "RB",
 "inj": "",
 "pts": 15.9,
-"live_proj": 19.67,
-"clock": "15:00 - 4th"
+"live_proj": 19.63,
+"clock": "14:51 - 4th"
 },
 {
 "name": "Matthew Golden",
@@ -439,7 +439,7 @@
 "clock": "12/13 - 8:20 PM EST"
 }
 ],
-"proj_left": 17.5
+"proj_left": 17.46
 },
 "decided": null,
 "id": "g3"
@@ -452,7 +452,7 @@
 "team": "Gibbs Getting a Krafty",
 "pts": 104.76,
 "proj": 134.16,
-"wp": 0.33999999999999997,
+"wp": 0.35,
 "proj_pre": 125.41,
 "left": [
 {
@@ -502,8 +502,8 @@
 "team_id": "7",
 "team": "Likely Caff Injuries",
 "pts": 126.0,
-"proj": 140.06,
-"wp": 0.66,
+"proj": 139.96,
+"wp": 0.65,
 "proj_pre": 148.9,
 "left": [
 {
@@ -516,8 +516,8 @@
 "slot": "RB",
 "inj": "",
 "pts": 10.9,
-"live_proj": 13.71,
-"clock": "9:51 - 4th"
+"live_proj": 13.63,
+"clock": "9:36 - 4th"
 },
 {
 "name": "Isaiah Likely",
@@ -529,8 +529,8 @@
 "slot": "TE",
 "inj": "",
 "pts": 12.2,
-"live_proj": 14.49,
-"clock": "15:00 - 4th"
+"live_proj": 14.47,
+"clock": "14:51 - 4th"
 },
 {
 "name": "Cam Little",
@@ -559,7 +559,7 @@
 "clock": "5:33 - 4th"
 }
 ],
-"proj_left": 14.06
+"proj_left": 13.96
 },
 "decided": null,
 "id": "g4"
@@ -949,9 +949,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 7.69,
-"live_proj": 6.12
+"live_proj": 6.1
 },
 {
 "name": "Rome Odunze",
@@ -1005,9 +1005,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs NYG",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 17.54,
-"live_proj": 27.59
+"live_proj": 27.54
 },
 {
 "name": "Jordan Love",
@@ -1147,7 +1147,7 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 0.0,
 "live_proj": 0.0
 }
@@ -1158,7 +1158,7 @@
 "upcoming": 2,
 "bye": 0
 },
-"live_proj": 124.08
+"live_proj": 124.01
 },
 "Andre": {
 "starters": [
@@ -1172,9 +1172,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 19.76,
-"live_proj": 22.38
+"live_proj": 22.3
 },
 {
 "name": "James Cook III",
@@ -1298,9 +1298,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs NYG",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 8.18,
-"live_proj": 15.04
+"live_proj": 15.02
 }
 ],
 "bench": [
@@ -1395,7 +1395,7 @@
 "upcoming": 2,
 "bye": 0
 },
-"live_proj": 113.49
+"live_proj": 113.39
 },
 "Watkins": {
 "starters": [
@@ -1451,9 +1451,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 11.26,
-"live_proj": 4.15
+"live_proj": 4.1
 },
 {
 "name": "Zay Flowers",
@@ -1479,9 +1479,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 11.26,
-"live_proj": 11.35
+"live_proj": 11.3
 },
 {
 "name": "Konata Mumpfield",
@@ -1493,9 +1493,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SF",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 8.69,
-"live_proj": 2.83
+"live_proj": 2.79
 },
 {
 "name": "Kirk Cousins",
@@ -1593,9 +1593,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 6.93,
-"live_proj": 1.73
+"live_proj": 1.72
 },
 {
 "name": "Bhayshul Tuten",
@@ -1646,7 +1646,7 @@
 "upcoming": 1,
 "bye": 0
 },
-"live_proj": 114.63
+"live_proj": 114.49
 },
 "Chris": {
 "starters": [
@@ -1702,9 +1702,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 10.27,
-"live_proj": 9.87
+"live_proj": 9.84
 },
 {
 "name": "Carnell Tate",
@@ -1772,9 +1772,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 6.2,
-"live_proj": 4.05
+"live_proj": 4.03
 },
 {
 "name": "Bears",
@@ -1830,9 +1830,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SF",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 9.24,
-"live_proj": 4.72
+"live_proj": 4.68
 },
 {
 "name": "Makai Lemon",
@@ -1858,7 +1858,7 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SF",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 0.0,
 "live_proj": 0.0
 },
@@ -1883,7 +1883,7 @@
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 142.6
+"live_proj": 142.55
 },
 "Rich": {
 "starters": [
@@ -2063,13 +2063,13 @@
 "nfl": "LA",
 "slot": "BN",
 "inj": "",
-"pts": 4.64,
+"pts": 2.64,
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SF",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 14.45,
-"live_proj": 7.01
+"live_proj": 4.95
 },
 {
 "name": "Dalton Kincaid",
@@ -2162,9 +2162,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 17.09,
-"live_proj": 13.71
+"live_proj": 13.63
 },
 {
 "name": "Sione Vaki",
@@ -2218,9 +2218,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 9.17,
-"live_proj": 14.49
+"live_proj": 14.47
 },
 {
 "name": "Kyle Monangai",
@@ -2385,7 +2385,7 @@
 "upcoming": 1,
 "bye": 0
 },
-"live_proj": 140.06
+"live_proj": 139.96
 },
 "Wiggy": {
 "starters": [
@@ -2413,9 +2413,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs NYG",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 15.08,
-"live_proj": 19.67
+"live_proj": 19.63
 },
 {
 "name": "Kenneth Walker III",
@@ -2583,9 +2583,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs NYG",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 6.47,
-"live_proj": 2.32
+"live_proj": 2.3
 },
 {
 "name": "Pat Bryant",
@@ -2611,7 +2611,7 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SF",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 0.0,
 "live_proj": 0.0
 },
@@ -2636,7 +2636,7 @@
 "upcoming": 1,
 "bye": 0
 },
-"live_proj": 107.58
+"live_proj": 107.54
 },
 "Mark": {
 "starters": [
@@ -2762,9 +2762,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 7.36,
-"live_proj": 13.51
+"live_proj": 13.48
 },
 {
 "name": "Lions",
@@ -2848,9 +2848,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 12.71,
-"live_proj": 14.66
+"live_proj": 14.63
 },
 {
 "name": "Drake Maye",
@@ -2887,7 +2887,7 @@
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 121.97
+"live_proj": 121.94
 },
 "Tino": {
 "starters": [
@@ -2915,9 +2915,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SF",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 14.59,
-"live_proj": 13.7
+"live_proj": 13.63
 },
 {
 "name": "Travis Etienne Jr.",
@@ -3013,9 +3013,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs NYG",
-"clock": "15:00 - 4th",
+"clock": "14:51 - 4th",
 "pre_proj": 8.17,
-"live_proj": 9.04
+"live_proj": 9.02
 },
 {
 "name": "Jaguars",
@@ -3085,9 +3085,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 4.37,
-"live_proj": 13.22
+"live_proj": 13.2
 },
 {
 "name": "Deebo Samuel Sr.",
@@ -3099,9 +3099,9 @@
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 8.73,
-"live_proj": 11.53
+"live_proj": 11.5
 },
 {
 "name": "49ers",
@@ -3109,13 +3109,13 @@
 "nfl": "SF",
 "slot": "BN",
 "inj": "",
-"pts": 8.0,
+"pts": 10.0,
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
-"clock": "9:51 - 4th",
+"clock": "9:36 - 4th",
 "pre_proj": 5.34,
-"live_proj": 8.88
+"live_proj": 10.85
 }
 ],
 "counts": {
@@ -3124,7 +3124,7 @@
 "upcoming": 2,
 "bye": 0
 },
-"live_proj": 98.41
+"live_proj": 98.32
 }
 },
 "nfl": [
@@ -3299,9 +3299,9 @@
 "w": 13,
 "l": 1,
 "t": 0,
-"pf": 2022.17,
+"pf": 2022.03,
 "pf_season": 1907.54,
-"wk": 114.63
+"wk": 114.49
 },
 {
 "seed": 2,
@@ -3310,9 +3310,9 @@
 "w": 10,
 "l": 4,
 "t": 0,
-"pf": 2038.52,
+"pf": 2038.42,
 "pf_season": 1898.46,
-"wk": 140.06
+"wk": 139.96
 },
 {
 "seed": 3,
@@ -3332,9 +3332,9 @@
 "w": 8,
 "l": 6,
 "t": 0,
-"pf": 1806.7,
+"pf": 1806.63,
 "pf_season": 1682.62,
-"wk": 124.08
+"wk": 124.01
 },
 {
 "seed": 5,
@@ -3343,9 +3343,9 @@
 "w": 7,
 "l": 7,
 "t": 0,
-"pf": 1942.07,
+"pf": 1941.97,
 "pf_season": 1828.58,
-"wk": 113.49
+"wk": 113.39
 },
 {
 "seed": 6,
@@ -3354,9 +3354,9 @@
 "w": 7,
 "l": 7,
 "t": 0,
-"pf": 1853.23,
+"pf": 1853.2,
 "pf_season": 1731.26,
-"wk": 121.97
+"wk": 121.94
 },
 {
 "seed": null,
@@ -3365,9 +3365,9 @@
 "w": 6,
 "l": 8,
 "t": 0,
-"pf": 1846.22,
+"pf": 1846.18,
 "pf_season": 1738.64,
-"wk": 107.58
+"wk": 107.54
 },
 {
 "seed": null,
@@ -3376,9 +3376,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1694.17,
+"pf": 1694.08,
 "pf_season": 1595.76,
-"wk": 98.41
+"wk": 98.32
 },
 {
 "seed": null,
@@ -3398,9 +3398,9 @@
 "w": 2,
 "l": 12,
 "t": 0,
-"pf": 1627.7,
+"pf": 1627.65,
 "pf_season": 1485.1,
-"wk": 142.6
+"wk": 142.55
 }
 ],
 "view_live": [
