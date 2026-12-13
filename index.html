@@ -195,7 +195,7 @@ function ago(iso){
 function tick(){
   if(data) $('updated').textContent = 'Yahoo data as of ' + new Date(data.updated).toLocaleTimeString([], {hour:'numeric', minute:'2-digit'}) + ' · ' + ago(data.updated);
   const left = Math.max(0, nextAt - Date.now());
-  $('next').textContent = 'next refresh ' + Math.ceil(left/1000/60) + ' min';
+  $('next').textContent = 'next check in ' + Math.ceil(left/1000) + 's';
   if(left === 0 && nextAt) load();
 }
 
