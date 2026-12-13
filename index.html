@@ -156,9 +156,12 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 
 async function load(){
   try{
-    const r = await fetch('data.json?v=' + Date.now(), {cache:'no-store'});
+    const v = Date.now();
+    let r = await fetch('https://raw.githubusercontent.com/skitomorrow/sbff-live/main/data.json?v=' + v, {cache:'no-store'}).catch(() => null);
+    if(!r || !r.ok) r = await fetch('data.json?v=' + v, {cache:'no-store'});
     if(!r.ok) throw new Error('HTTP '+r.status);
-    data = await r.json();
+    const fresh = await r.json();
+    if(!data || new Date(fresh.updated) >= new Date(data.updated)) data = fresh;
     $('err').style.display='none';
     render();
   }catch(e){
