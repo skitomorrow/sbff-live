@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-13T22:42:40.065040+00:00",
+"updated": "2026-12-13T22:44:48.478306+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -212,7 +212,7 @@
 "team": "No FNG way",
 "pts": 95.78,
 "proj": 123.4,
-"wp": 0.77,
+"wp": 0.76,
 "proj_pre": 127.21,
 "left": [
 {
@@ -274,9 +274,9 @@
 "owner": "Tino",
 "team_id": "10",
 "team": "All Barkley No Bite",
-"pts": 60.38,
-"proj": 100.78,
-"wp": 0.22999999999999998,
+"pts": 61.38,
+"proj": 101.78,
+"wp": 0.24,
 "proj_pre": 124.47,
 "left": [
 {
@@ -327,8 +327,8 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "slot": "K",
 "inj": "",
-"pts": 4.0,
-"live_proj": 8.21,
+"pts": 5.0,
+"live_proj": 9.21,
 "clock": "0:57 - 2nd"
 },
 {
@@ -3009,13 +3009,13 @@
 "nfl": "SEA",
 "slot": "K",
 "inj": "",
-"pts": 4.0,
+"pts": 5.0,
 "game": "live",
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs NYG",
 "clock": "0:57 - 2nd",
 "pre_proj": 8.17,
-"live_proj": 8.21
+"live_proj": 9.21
 },
 {
 "name": "Jaguars",
@@ -3124,7 +3124,7 @@
 "upcoming": 2,
 "bye": 0
 },
-"live_proj": 100.78
+"live_proj": 101.78
 }
 },
 "nfl": [
@@ -3280,8 +3280,8 @@
 "GB": "upcoming",
 "PIT": "upcoming",
 "JAX": "upcoming",
-"DAL": "bye",
-"ARI": "bye"
+"ARI": "bye",
+"DAL": "bye"
 },
 "decided": {},
 "undecided": [
@@ -3376,9 +3376,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1696.54,
+"pf": 1697.54,
 "pf_season": 1595.76,
-"wk": 100.78
+"wk": 101.78
 },
 {
 "seed": null,
@@ -3488,9 +3488,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1656.14,
+"pf": 1657.14,
 "pf_season": 1595.76,
-"wk": 60.38
+"wk": 61.38
 },
 {
 "seed": null,
