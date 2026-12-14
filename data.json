@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T07:20:29.726916+00:00",
+"updated": "2026-12-14T07:22:36.886464+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -36,8 +36,8 @@
 "owner": "Jay",
 "team_id": "2",
 "team": "Firesale",
-"pts": 146.1,
-"proj": 146.1,
+"pts": 144.1,
+"proj": 144.1,
 "wp": 1,
 "proj_pre": 122.52,
 "left": [],
@@ -672,13 +672,13 @@
 "nfl": "BAL",
 "slot": "DEF",
 "inj": "",
-"pts": 12.0,
+"pts": 10.0,
 "game": "final",
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TB",
 "clock": "Final",
 "pre_proj": 6.14,
-"live_proj": 12.0
+"live_proj": 10.0
 }
 ],
 "bench": [
@@ -787,7 +787,7 @@
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 146.1
+"live_proj": 144.1
 },
 "Andre": {
 "starters": [
@@ -2962,9 +2962,9 @@
 "w": 8,
 "l": 6,
 "t": 0,
-"pf": 1828.72,
+"pf": 1826.72,
 "pf_season": 1682.62,
-"wk": 146.1
+"wk": 144.1
 },
 {
 "seed": 5,
@@ -3074,9 +3074,9 @@
 "w": 8,
 "l": 6,
 "t": 0,
-"pf": 1828.72,
+"pf": 1826.72,
 "pf_season": 1682.62,
-"wk": 146.1
+"wk": 144.1
 },
 {
 "seed": 5,
