@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T08:39:21.157867+00:00",
+"updated": "2026-12-14T08:41:28.074929+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -64,7 +64,7 @@
 "team_id": "4",
 "team": "No FNG way",
 "pts": 103.28,
-"proj": 115.56,
+"proj": 115.59,
 "wp": 0.9299999999999999,
 "proj_pre": 127.02,
 "left": [
@@ -78,18 +78,18 @@
 "slot": "RB",
 "inj": "",
 "pts": 0.0,
-"live_proj": 12.28,
+"live_proj": 12.31,
 "clock": "12/14 - 8:15 PM EST"
 }
 ],
-"proj_left": 12.28
+"proj_left": 12.31
 },
 "b": {
 "owner": "Tino",
 "team_id": "10",
 "team": "All Barkley No Bite",
 "pts": 70.98,
-"proj": 93.81,
+"proj": 93.93,
 "wp": 0.07000000000000006,
 "proj_pre": 124.69,
 "left": [
@@ -103,7 +103,7 @@
 "slot": "QB",
 "inj": "",
 "pts": 0.0,
-"live_proj": 16.09,
+"live_proj": 16.19,
 "clock": "12/14 - 8:15 PM EST"
 },
 {
@@ -116,11 +116,11 @@
 "slot": "DEF",
 "inj": "",
 "pts": 0.0,
-"live_proj": 6.74,
+"live_proj": 6.76,
 "clock": "12/14 - 8:15 PM EST"
 }
 ],
-"proj_left": 22.83
+"proj_left": 22.95
 },
 "decided": null,
 "id": "g2"
@@ -170,7 +170,7 @@
 "team_id": "7",
 "team": "Likely Caff Injuries",
 "pts": 129.1,
-"proj": 137.41,
+"proj": 137.4,
 "wp": 0.050000000000000044,
 "proj_pre": 148.93,
 "left": [
@@ -184,11 +184,11 @@
 "slot": "K",
 "inj": "",
 "pts": 0.0,
-"live_proj": 8.31,
+"live_proj": 8.3,
 "clock": "12/14 - 8:15 PM EST"
 }
 ],
-"proj_left": 8.31
+"proj_left": 8.3
 },
 "decided": null,
 "id": "g4"
@@ -328,7 +328,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@PHI",
 "clock": "Final",
-"pre_proj": 15.53,
+"pre_proj": 15.55,
 "live_proj": 24.5
 },
 {
@@ -356,7 +356,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs NO",
 "clock": "Final",
-"pre_proj": 12.88,
+"pre_proj": 12.84,
 "live_proj": 15.6
 },
 {
@@ -370,7 +370,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TEN",
 "clock": "Final",
-"pre_proj": 10.73,
+"pre_proj": 10.7,
 "live_proj": 4.3
 },
 {
@@ -398,7 +398,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@PHI",
 "clock": "Final",
-"pre_proj": 16.27,
+"pre_proj": 16.26,
 "live_proj": 28.5
 },
 {
@@ -412,7 +412,7 @@
 "kickoff": "2026-12-13T21:05:00+00:00",
 "opp": "vs LAC",
 "clock": "Final",
-"pre_proj": 8.7,
+"pre_proj": 8.71,
 "live_proj": 15.3
 },
 {
@@ -442,7 +442,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@MIA",
 "clock": "Final",
-"pre_proj": 11.57,
+"pre_proj": 11.56,
 "live_proj": 16.1
 },
 {
@@ -551,7 +551,7 @@
 "kickoff": "2026-12-11T01:15:00+00:00",
 "opp": "vs MIN",
 "clock": "Final",
-"pre_proj": 13.28,
+"pre_proj": 13.29,
 "live_proj": 2.82
 },
 {
@@ -565,7 +565,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs DEN",
 "clock": "Final",
-"pre_proj": 10.98,
+"pre_proj": 10.97,
 "live_proj": 7.1
 },
 {
@@ -579,7 +579,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
 "clock": "Final",
-"pre_proj": 7.64,
+"pre_proj": 7.62,
 "live_proj": 5.7
 },
 {
@@ -607,7 +607,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@WAS",
 "clock": "Final/OT",
-"pre_proj": 12.82,
+"pre_proj": 12.83,
 "live_proj": 11.8
 },
 {
@@ -693,7 +693,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs KC",
 "clock": "Final",
-"pre_proj": 6.91,
+"pre_proj": 6.89,
 "live_proj": 2.6
 },
 {
@@ -721,8 +721,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 9.26,
-"live_proj": 9.26
+"pre_proj": 9.41,
+"live_proj": 9.41
 },
 {
 "name": "Rico Dowdle",
@@ -735,8 +735,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 6.91,
-"live_proj": 6.91
+"pre_proj": 6.92,
+"live_proj": 6.92
 },
 {
 "name": "Tyler Allgeier",
@@ -763,7 +763,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs NO",
 "clock": "Final",
-"pre_proj": 10.22,
+"pre_proj": 10.21,
 "live_proj": 13.0
 },
 {
@@ -816,7 +816,7 @@
 "kickoff": "2026-12-14T01:20:00+00:00",
 "opp": "@GB",
 "clock": "Final",
-"pre_proj": 16.12,
+"pre_proj": 16.11,
 "live_proj": 25.2
 },
 {
@@ -830,7 +830,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@WAS",
 "clock": "Final/OT",
-"pre_proj": 10.26,
+"pre_proj": 10.28,
 "live_proj": 7.0
 },
 {
@@ -844,7 +844,7 @@
 "kickoff": "2026-12-11T01:15:00+00:00",
 "opp": "@NE",
 "clock": "Final",
-"pre_proj": 15.41,
+"pre_proj": 15.4,
 "live_proj": 11.8
 },
 {
@@ -858,7 +858,7 @@
 "kickoff": "2026-12-14T01:20:00+00:00",
 "opp": "vs BUF",
 "clock": "Final",
-"pre_proj": 13.3,
+"pre_proj": 13.31,
 "live_proj": 13.8
 },
 {
@@ -1039,7 +1039,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TEN",
 "clock": "Final",
-"pre_proj": 21.46,
+"pre_proj": 21.48,
 "live_proj": 25.84
 },
 {
@@ -1053,8 +1053,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 12.28,
-"live_proj": 12.28
+"pre_proj": 12.31,
+"live_proj": 12.31
 },
 {
 "name": "Dylan Sampson",
@@ -1095,7 +1095,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TB",
 "clock": "Final",
-"pre_proj": 12.37,
+"pre_proj": 12.35,
 "live_proj": 22.8
 },
 {
@@ -1109,7 +1109,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
 "clock": "Final",
-"pre_proj": 11.26,
+"pre_proj": 11.25,
 "live_proj": 9.5
 },
 {
@@ -1123,7 +1123,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SF",
 "clock": "Final",
-"pre_proj": 8.69,
+"pre_proj": 8.68,
 "live_proj": 7.2
 },
 {
@@ -1137,7 +1137,7 @@
 "kickoff": "2026-12-11T01:15:00+00:00",
 "opp": "@NE",
 "clock": "Final",
-"pre_proj": 15.75,
+"pre_proj": 15.73,
 "live_proj": 4.54
 },
 {
@@ -1223,7 +1223,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
 "clock": "Final",
-"pre_proj": 6.93,
+"pre_proj": 6.96,
 "live_proj": 0.0
 },
 {
@@ -1237,8 +1237,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 9.14,
-"live_proj": 9.14
+"pre_proj": 9.34,
+"live_proj": 9.34
 },
 {
 "name": "Justice Hill",
@@ -1251,7 +1251,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TB",
 "clock": "Final",
-"pre_proj": 7.39,
+"pre_proj": 7.38,
 "live_proj": 11.4
 },
 {
@@ -1275,7 +1275,7 @@
 "upcoming": 1,
 "bye": 0
 },
-"live_proj": 115.56
+"live_proj": 115.59
 },
 "Chris": {
 "starters": [
@@ -1318,7 +1318,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@NYJ",
 "clock": "Final",
-"pre_proj": 8.24,
+"pre_proj": 8.26,
 "live_proj": 11.6
 },
 {
@@ -1332,7 +1332,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
 "clock": "Final",
-"pre_proj": 10.31,
+"pre_proj": 10.32,
 "live_proj": 10.1
 },
 {
@@ -1360,7 +1360,7 @@
 "kickoff": "2026-12-13T21:05:00+00:00",
 "opp": "vs LAC",
 "clock": "Final",
-"pre_proj": 13.79,
+"pre_proj": 13.8,
 "live_proj": 7.0
 },
 {
@@ -1374,7 +1374,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TEN",
 "clock": "Final",
-"pre_proj": 13.08,
+"pre_proj": 12.94,
 "live_proj": 31.5
 },
 {
@@ -1388,7 +1388,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@BAL",
 "clock": "Final",
-"pre_proj": 14.82,
+"pre_proj": 14.83,
 "live_proj": 31.24
 },
 {
@@ -1460,7 +1460,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SF",
 "clock": "Final",
-"pre_proj": 9.24,
+"pre_proj": 9.26,
 "live_proj": 3.5
 },
 {
@@ -1474,7 +1474,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs IND",
 "clock": "Final",
-"pre_proj": 6.3,
+"pre_proj": 6.32,
 "live_proj": 6.7
 },
 {
@@ -1555,7 +1555,7 @@
 "kickoff": "2026-12-13T21:05:00+00:00",
 "opp": "@LV",
 "clock": "Final",
-"pre_proj": 14.14,
+"pre_proj": 14.13,
 "live_proj": 12.4
 },
 {
@@ -1597,7 +1597,7 @@
 "kickoff": "2026-12-14T01:20:00+00:00",
 "opp": "vs BUF",
 "clock": "Final",
-"pre_proj": 7.48,
+"pre_proj": 7.56,
 "live_proj": 6.7
 },
 {
@@ -1683,7 +1683,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@NYJ",
 "clock": "Final",
-"pre_proj": 7.93,
+"pre_proj": 7.92,
 "live_proj": 7.7
 },
 {
@@ -1739,7 +1739,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs KC",
 "clock": "Final",
-"pre_proj": 7.56,
+"pre_proj": 7.57,
 "live_proj": 18.0
 },
 {
@@ -1792,7 +1792,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
 "clock": "Final",
-"pre_proj": 17.09,
+"pre_proj": 17.1,
 "live_proj": 12.1
 },
 {
@@ -1806,7 +1806,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TEN",
 "clock": "Final",
-"pre_proj": 13.8,
+"pre_proj": 13.83,
 "live_proj": 5.4
 },
 {
@@ -1820,7 +1820,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TEN",
 "clock": "Final",
-"pre_proj": 18.37,
+"pre_proj": 18.34,
 "live_proj": 20.2
 },
 {
@@ -1848,7 +1848,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
 "clock": "Final",
-"pre_proj": 9.17,
+"pre_proj": 9.19,
 "live_proj": 16.1
 },
 {
@@ -1876,7 +1876,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs NO",
 "clock": "Final",
-"pre_proj": 18.43,
+"pre_proj": 18.44,
 "live_proj": 33.18
 },
 {
@@ -1890,8 +1890,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 8.31,
-"live_proj": 8.31
+"pre_proj": 8.3,
+"live_proj": 8.3
 },
 {
 "name": "Raiders",
@@ -1962,7 +1962,7 @@
 "kickoff": "2026-12-13T21:05:00+00:00",
 "opp": "vs LAC",
 "clock": "Final",
-"pre_proj": 17.71,
+"pre_proj": 17.81,
 "live_proj": 10.34
 },
 {
@@ -1976,7 +1976,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs CHI",
 "clock": "Final",
-"pre_proj": 7.45,
+"pre_proj": 7.44,
 "live_proj": 10.9
 },
 {
@@ -1990,7 +1990,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs DEN",
 "clock": "Final",
-"pre_proj": 6.83,
+"pre_proj": 6.82,
 "live_proj": 3.4
 },
 {
@@ -2014,7 +2014,7 @@
 "upcoming": 1,
 "bye": 0
 },
-"live_proj": 137.41
+"live_proj": 137.4
 },
 "Wiggy": {
 "starters": [
@@ -2043,7 +2043,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs NYG",
 "clock": "Final",
-"pre_proj": 15.11,
+"pre_proj": 15.12,
 "live_proj": 15.9
 },
 {
@@ -2057,7 +2057,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@CIN",
 "clock": "Final",
-"pre_proj": 19.53,
+"pre_proj": 19.54,
 "live_proj": 9.0
 },
 {
@@ -2127,7 +2127,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs ATL",
 "clock": "Final",
-"pre_proj": 15.53,
+"pre_proj": 15.54,
 "live_proj": 15.7
 },
 {
@@ -2185,7 +2185,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "@CIN",
 "clock": "Final",
-"pre_proj": 7.27,
+"pre_proj": 7.29,
 "live_proj": 0.4
 },
 {
@@ -2199,7 +2199,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TB",
 "clock": "Final",
-"pre_proj": 13.88,
+"pre_proj": 13.89,
 "live_proj": 26.52
 },
 {
@@ -2213,7 +2213,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs NYG",
 "clock": "Final",
-"pre_proj": 6.48,
+"pre_proj": 6.5,
 "live_proj": 7.2
 },
 {
@@ -2280,7 +2280,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs IND",
 "clock": "Final",
-"pre_proj": 17.1,
+"pre_proj": 17.12,
 "live_proj": 1.96
 },
 {
@@ -2294,7 +2294,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs NO",
 "clock": "Final",
-"pre_proj": 18.89,
+"pre_proj": 18.87,
 "live_proj": 41.5
 },
 {
@@ -2322,7 +2322,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs HOU",
 "clock": "Final/OT",
-"pre_proj": 9.77,
+"pre_proj": 9.78,
 "live_proj": 6.8
 },
 {
@@ -2406,7 +2406,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs TEN",
 "clock": "Final",
-"pre_proj": 5.66,
+"pre_proj": 5.64,
 "live_proj": 4.0
 }
 ],
@@ -2450,8 +2450,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 5.47,
-"live_proj": 5.47
+"pre_proj": 5.49,
+"live_proj": 5.49
 },
 {
 "name": "Colston Loveland",
@@ -2478,7 +2478,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "@SEA",
 "clock": "Final",
-"pre_proj": 12.71,
+"pre_proj": 12.72,
 "live_proj": 12.14
 },
 {
@@ -2531,8 +2531,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 16.09,
-"live_proj": 16.09
+"pre_proj": 16.19,
+"live_proj": 16.19
 },
 {
 "name": "Blake Corum",
@@ -2573,7 +2573,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs IND",
 "clock": "Final",
-"pre_proj": 14.82,
+"pre_proj": 14.86,
 "live_proj": 0.0
 },
 {
@@ -2587,7 +2587,7 @@
 "kickoff": "2026-12-13T21:05:00+00:00",
 "opp": "@LV",
 "clock": "Final",
-"pre_proj": 11.25,
+"pre_proj": 11.23,
 "live_proj": 15.0
 },
 {
@@ -2615,7 +2615,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs IND",
 "clock": "Final",
-"pre_proj": 11.83,
+"pre_proj": 11.82,
 "live_proj": 5.6
 },
 {
@@ -2657,8 +2657,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 6.74,
-"live_proj": 6.74
+"pre_proj": 6.76,
+"live_proj": 6.76
 }
 ],
 "bench": [
@@ -2687,7 +2687,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs KC",
 "clock": "Final",
-"pre_proj": 9.62,
+"pre_proj": 9.61,
 "live_proj": 19.0
 },
 {
@@ -2701,8 +2701,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 7.19,
-"live_proj": 7.19
+"pre_proj": 7.24,
+"live_proj": 7.24
 },
 {
 "name": "Kaelon Black",
@@ -2729,7 +2729,7 @@
 "kickoff": "2026-12-13T21:25:00+00:00",
 "opp": "vs LA",
 "clock": "Final",
-"pre_proj": 8.73,
+"pre_proj": 8.74,
 "live_proj": 11.2
 },
 {
@@ -2753,7 +2753,7 @@
 "upcoming": 2,
 "bye": 0
 },
-"live_proj": 93.81
+"live_proj": 93.93
 }
 },
 "nfl": [
@@ -2929,9 +2929,9 @@
 "w": 13,
 "l": 1,
 "t": 0,
-"pf": 2023.1,
+"pf": 2023.13,
 "pf_season": 1907.54,
-"wk": 115.56
+"wk": 115.59
 },
 {
 "seed": 2,
@@ -2951,9 +2951,9 @@
 "w": 9,
 "l": 5,
 "t": 0,
-"pf": 2035.87,
+"pf": 2035.86,
 "pf_season": 1898.46,
-"wk": 137.41
+"wk": 137.4
 },
 {
 "seed": 4,
@@ -3006,9 +3006,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1689.57,
+"pf": 1689.69,
 "pf_season": 1595.76,
-"wk": 93.81
+"wk": 93.93
 },
 {
 "seed": null,
