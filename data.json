@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T05:23:20.175139+00:00",
+"updated": "2026-12-14T05:25:29.488931+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -170,7 +170,7 @@
 "team_id": "7",
 "team": "Likely Caff Injuries",
 "pts": 129.1,
-"proj": 137.42,
+"proj": 137.41,
 "wp": 0.050000000000000044,
 "proj_pre": 148.9,
 "left": [
@@ -184,11 +184,11 @@
 "slot": "K",
 "inj": "",
 "pts": 0.0,
-"live_proj": 8.32,
+"live_proj": 8.31,
 "clock": "12/14 - 8:15 PM EST"
 }
 ],
-"proj_left": 8.32
+"proj_left": 8.31
 },
 "decided": null,
 "id": "g4"
@@ -412,7 +412,7 @@
 "kickoff": "2026-12-13T21:05:00+00:00",
 "opp": "vs LAC",
 "clock": "Final",
-"pre_proj": 8.69,
+"pre_proj": 8.7,
 "live_proj": 15.3
 },
 {
@@ -1597,7 +1597,7 @@
 "kickoff": "2026-12-14T01:20:00+00:00",
 "opp": "vs BUF",
 "clock": "Final",
-"pre_proj": 7.55,
+"pre_proj": 7.48,
 "live_proj": 6.7
 },
 {
@@ -1739,7 +1739,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs KC",
 "clock": "Final",
-"pre_proj": 7.53,
+"pre_proj": 7.56,
 "live_proj": 18.0
 },
 {
@@ -1890,8 +1890,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 8.32,
-"live_proj": 8.32
+"pre_proj": 8.31,
+"live_proj": 8.31
 },
 {
 "name": "Raiders",
@@ -2014,7 +2014,7 @@
 "upcoming": 1,
 "bye": 0
 },
-"live_proj": 137.42
+"live_proj": 137.41
 },
 "Wiggy": {
 "starters": [
@@ -2951,9 +2951,9 @@
 "w": 9,
 "l": 5,
 "t": 0,
-"pf": 2035.88,
+"pf": 2035.87,
 "pf_season": 1898.46,
-"wk": 137.42
+"wk": 137.41
 },
 {
 "seed": 4,
