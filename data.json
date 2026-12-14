@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T14:56:00.485024+00:00",
+"updated": "2026-12-14T14:58:08.854093+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -64,7 +64,7 @@
 "team_id": "4",
 "team": "No FNG way",
 "pts": 103.28,
-"proj": 115.56,
+"proj": 115.43,
 "wp": 0.9299999999999999,
 "proj_pre": 127.02,
 "left": [
@@ -78,18 +78,18 @@
 "slot": "RB",
 "inj": "",
 "pts": 0.0,
-"live_proj": 12.28,
+"live_proj": 12.15,
 "clock": "12/14 - 8:15 PM EST"
 }
 ],
-"proj_left": 12.28
+"proj_left": 12.15
 },
 "b": {
 "owner": "Tino",
 "team_id": "10",
 "team": "All Barkley No Bite",
 "pts": 70.98,
-"proj": 93.95,
+"proj": 94.18,
 "wp": 0.07000000000000006,
 "proj_pre": 124.7,
 "left": [
@@ -103,7 +103,7 @@
 "slot": "QB",
 "inj": "",
 "pts": 0.0,
-"live_proj": 16.21,
+"live_proj": 16.41,
 "clock": "12/14 - 8:15 PM EST"
 },
 {
@@ -116,11 +116,11 @@
 "slot": "DEF",
 "inj": "",
 "pts": 0.0,
-"live_proj": 6.76,
+"live_proj": 6.79,
 "clock": "12/14 - 8:15 PM EST"
 }
 ],
-"proj_left": 22.97
+"proj_left": 23.2
 },
 "decided": null,
 "id": "g2"
@@ -412,7 +412,7 @@
 "kickoff": "2026-12-13T21:05:00+00:00",
 "opp": "vs LAC",
 "clock": "Final",
-"pre_proj": 8.72,
+"pre_proj": 8.73,
 "live_proj": 15.3
 },
 {
@@ -721,8 +721,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 9.43,
-"live_proj": 9.43
+"pre_proj": 9.61,
+"live_proj": 9.61
 },
 {
 "name": "Rico Dowdle",
@@ -735,8 +735,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 6.9,
-"live_proj": 6.9
+"pre_proj": 6.84,
+"live_proj": 6.84
 },
 {
 "name": "Tyler Allgeier",
@@ -958,8 +958,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 7.77,
-"live_proj": 7.77
+"pre_proj": 7.91,
+"live_proj": 7.91
 },
 {
 "name": "Pat Freiermuth",
@@ -972,8 +972,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 5.53,
-"live_proj": 5.53
+"pre_proj": 5.62,
+"live_proj": 5.62
 },
 {
 "name": "Quinshon Judkins",
@@ -1039,8 +1039,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 12.28,
-"live_proj": 12.28
+"pre_proj": 12.15,
+"live_proj": 12.15
 },
 {
 "name": "Dylan Sampson",
@@ -1223,8 +1223,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 9.33,
-"live_proj": 9.33
+"pre_proj": 9.19,
+"live_proj": 9.19
 },
 {
 "name": "Justice Hill",
@@ -1261,7 +1261,7 @@
 "upcoming": 1,
 "bye": 0
 },
-"live_proj": 115.56
+"live_proj": 115.43
 },
 "Chris": {
 "starters": [
@@ -1725,7 +1725,7 @@
 "kickoff": "2026-12-13T18:00:00+00:00",
 "opp": "vs KC",
 "clock": "Final",
-"pre_proj": 7.59,
+"pre_proj": 7.6,
 "live_proj": 18.0
 },
 {
@@ -2436,8 +2436,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 5.5,
-"live_proj": 5.5
+"pre_proj": 5.59,
+"live_proj": 5.59
 },
 {
 "name": "Colston Loveland",
@@ -2517,8 +2517,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 16.21,
-"live_proj": 16.21
+"pre_proj": 16.41,
+"live_proj": 16.41
 },
 {
 "name": "Blake Corum",
@@ -2643,8 +2643,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 6.76,
-"live_proj": 6.76
+"pre_proj": 6.79,
+"live_proj": 6.79
 }
 ],
 "bench": [
@@ -2687,8 +2687,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 7.26,
-"live_proj": 7.26
+"pre_proj": 7.38,
+"live_proj": 7.38
 },
 {
 "name": "Kaelon Black",
@@ -2739,7 +2739,7 @@
 "upcoming": 2,
 "bye": 0
 },
-"live_proj": 93.95
+"live_proj": 94.18
 }
 },
 "nfl": [
@@ -2915,9 +2915,9 @@
 "w": 13,
 "l": 1,
 "t": 0,
-"pf": 2023.1,
+"pf": 2022.97,
 "pf_season": 1907.54,
-"wk": 115.56
+"wk": 115.43
 },
 {
 "seed": 2,
@@ -2992,9 +2992,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1689.71,
+"pf": 1689.94,
 "pf_season": 1595.76,
-"wk": 93.95
+"wk": 94.18
 },
 {
 "seed": null,
