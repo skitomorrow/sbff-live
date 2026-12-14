@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T03:54:53.068454+00:00",
+"updated": "2026-12-14T03:57:16.752162+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -2010,13 +2010,13 @@
 "nfl": "GB",
 "slot": "BN",
 "inj": "",
-"pts": 15.6,
+"pts": 15.8,
 "game": "live",
 "kickoff": "2026-12-14T01:20:00+00:00",
 "opp": "vs BUF",
 "clock": "15:00 - 4th",
 "pre_proj": 13.16,
-"live_proj": 18.89
+"live_proj": 19.09
 },
 {
 "name": "Harold Fannin Jr.",
@@ -3004,8 +3004,8 @@
 "GB": "live",
 "PIT": "upcoming",
 "JAX": "upcoming",
-"DAL": "bye",
-"ARI": "bye"
+"ARI": "bye",
+"DAL": "bye"
 },
 "decided": {
 "g0": "a"
