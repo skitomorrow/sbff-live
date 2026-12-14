@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T00:58:02.873301+00:00",
+"updated": "2026-12-14T01:00:13.089310+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -12,7 +12,7 @@
 "pts": 159.24,
 "proj": 159.24,
 "wp": 1,
-"proj_pre": 129.11,
+"proj_pre": 129.09,
 "left": [],
 "proj_left": 0.0
 },
@@ -39,7 +39,7 @@
 "pts": 114.82,
 "proj": 140.68,
 "wp": 0.9099999999999999,
-"proj_pre": 122.53,
+"proj_pre": 122.52,
 "left": [
 {
 "name": "Jordan Love",
@@ -77,7 +77,7 @@
 "pts": 83.24,
 "proj": 112.55,
 "wp": 0.09000000000000008,
-"proj_pre": 119.68,
+"proj_pre": 119.69,
 "left": [
 {
 "name": "James Cook III",
@@ -145,7 +145,7 @@
 "pts": 70.98,
 "proj": 93.93,
 "wp": 0.07000000000000006,
-"proj_pre": 124.5,
+"proj_pre": 124.34,
 "left": [
 {
 "name": "Trevor Lawrence",
@@ -188,7 +188,7 @@
 "pts": 140.0,
 "proj": 140.0,
 "wp": 0.99,
-"proj_pre": 118.1,
+"proj_pre": 118.07,
 "left": [],
 "proj_left": 0.0
 },
@@ -229,7 +229,7 @@
 "pts": 104.76,
 "proj": 132.86,
 "wp": 0.32000000000000006,
-"proj_pre": 125.41,
+"proj_pre": 125.45,
 "left": [
 {
 "name": "Josh Allen",
