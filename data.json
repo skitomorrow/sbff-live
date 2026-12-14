@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T15:13:20.800534+00:00",
+"updated": "2026-12-14T15:15:28.397432+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -66,7 +66,7 @@
 "pts": 103.28,
 "proj": 115.43,
 "wp": 0.9299999999999999,
-"proj_pre": 127.02,
+"proj_pre": 127.05,
 "left": [
 {
 "name": "Jaylen Warren",
@@ -91,7 +91,7 @@
 "pts": 70.98,
 "proj": 94.18,
 "wp": 0.07000000000000006,
-"proj_pre": 124.67,
+"proj_pre": 124.66,
 "left": [
 {
 "name": "Trevor Lawrence",
@@ -172,7 +172,7 @@
 "pts": 129.1,
 "proj": 137.4,
 "wp": 0.050000000000000044,
-"proj_pre": 148.93,
+"proj_pre": 148.9,
 "left": [
 {
 "name": "Cam Little",
@@ -2895,8 +2895,8 @@
 "GB": "final",
 "PIT": "upcoming",
 "JAX": "upcoming",
-"ARI": "bye",
-"DAL": "bye"
+"DAL": "bye",
+"ARI": "bye"
 },
 "decided": {
 "g0": "a",
