@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T22:51:49.430590+00:00",
+"updated": "2026-12-14T22:53:57.885553+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -1061,7 +1061,7 @@
 "pos": "WR",
 "nfl": "SF",
 "slot": "WR",
-"inj": "",
+"inj": "Q",
 "pts": 2.3,
 "game": "final",
 "kickoff": "2026-12-13T21:25:00+00:00",
@@ -2709,7 +2709,7 @@
 "pos": "WR",
 "nfl": "SF",
 "slot": "BN",
-"inj": "",
+"inj": "Q",
 "pts": 11.2,
 "game": "final",
 "kickoff": "2026-12-13T21:25:00+00:00",
@@ -2895,8 +2895,8 @@
 "GB": "final",
 "PIT": "upcoming",
 "JAX": "upcoming",
-"ARI": "bye",
-"DAL": "bye"
+"DAL": "bye",
+"ARI": "bye"
 },
 "decided": {
 "g0": "a",
