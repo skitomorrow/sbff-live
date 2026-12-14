@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T14:58:08.854093+00:00",
+"updated": "2026-12-14T15:00:31.819557+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -91,7 +91,7 @@
 "pts": 70.98,
 "proj": 94.18,
 "wp": 0.07000000000000006,
-"proj_pre": 124.7,
+"proj_pre": 124.67,
 "left": [
 {
 "name": "Trevor Lawrence",
@@ -2895,8 +2895,8 @@
 "GB": "final",
 "PIT": "upcoming",
 "JAX": "upcoming",
-"DAL": "bye",
-"ARI": "bye"
+"ARI": "bye",
+"DAL": "bye"
 },
 "decided": {
 "g0": "a",
