@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T05:56:51.381588+00:00",
+"updated": "2026-12-14T06:20:24.490663+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -66,7 +66,7 @@
 "pts": 103.28,
 "proj": 115.56,
 "wp": 0.9299999999999999,
-"proj_pre": 127.26,
+"proj_pre": 127.34,
 "left": [
 {
 "name": "Jaylen Warren",
@@ -91,7 +91,7 @@
 "pts": 70.98,
 "proj": 93.81,
 "wp": 0.07000000000000006,
-"proj_pre": 124.29,
+"proj_pre": 124.56,
 "left": [
 {
 "name": "Trevor Lawrence",
@@ -161,7 +161,7 @@
 "pts": 146.6,
 "proj": 146.6,
 "wp": 0.95,
-"proj_pre": 117.39,
+"proj_pre": 125.45,
 "left": [],
 "proj_left": 0.0
 },
@@ -1591,7 +1591,7 @@
 "pos": "TE",
 "nfl": "GB",
 "slot": "TE",
-"inj": "O",
+"inj": "Q",
 "pts": 6.7,
 "game": "final",
 "kickoff": "2026-12-14T01:20:00+00:00",
@@ -2909,8 +2909,8 @@
 "GB": "final",
 "PIT": "upcoming",
 "JAX": "upcoming",
-"ARI": "bye",
-"DAL": "bye"
+"DAL": "bye",
+"ARI": "bye"
 },
 "decided": {
 "g0": "a",
