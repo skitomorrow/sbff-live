@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T16:41:21.085789+00:00",
+"updated": "2026-12-14T16:43:28.639762+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -2895,8 +2895,8 @@
 "GB": "final",
 "PIT": "upcoming",
 "JAX": "upcoming",
-"ARI": "bye",
-"DAL": "bye"
+"DAL": "bye",
+"ARI": "bye"
 },
 "decided": {
 "g0": "a",
