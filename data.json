@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T14:15:28.157750+00:00",
+"updated": "2026-12-14T14:17:35.169224+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -948,34 +948,6 @@
 "live_proj": 0.0
 },
 {
-"name": "Geno Smith",
-"pos": "QB",
-"nfl": "NYJ",
-"slot": "BN",
-"inj": "",
-"pts": 13.44,
-"game": "final",
-"kickoff": "2026-12-13T18:00:00+00:00",
-"opp": "vs DEN",
-"clock": "Final",
-"pre_proj": 15.07,
-"live_proj": 13.44
-},
-{
-"name": "Ryan Flournoy",
-"pos": "WR",
-"nfl": "DAL",
-"slot": "BN",
-"inj": "",
-"pts": 0.0,
-"game": "bye",
-"kickoff": null,
-"opp": "BYE",
-"clock": "",
-"pre_proj": 0.0,
-"live_proj": 0.0
-},
-{
 "name": "Quinshon Judkins",
 "pos": "RB",
 "nfl": "CLE",
@@ -1577,7 +1549,7 @@
 "pos": "TE",
 "nfl": "GB",
 "slot": "TE",
-"inj": "Q",
+"inj": "D",
 "pts": 6.7,
 "game": "final",
 "kickoff": "2026-12-14T01:20:00+00:00",
