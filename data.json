@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T17:17:33.392609+00:00",
+"updated": "2026-12-14T17:19:41.616512+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -89,7 +89,7 @@
 "team_id": "10",
 "team": "All Barkley No Bite",
 "pts": 70.98,
-"proj": 94.18,
+"proj": 94.19,
 "wp": 0.07000000000000006,
 "proj_pre": 124.67,
 "left": [
@@ -116,11 +116,11 @@
 "slot": "DEF",
 "inj": "",
 "pts": 0.0,
-"live_proj": 6.79,
+"live_proj": 6.8,
 "clock": "12/14 - 8:15 PM EST"
 }
 ],
-"proj_left": 23.2
+"proj_left": 23.21
 },
 "decided": null,
 "id": "g2"
@@ -2643,8 +2643,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "12/14 - 8:15 PM EST",
-"pre_proj": 6.79,
-"live_proj": 6.79
+"pre_proj": 6.8,
+"live_proj": 6.8
 }
 ],
 "bench": [
@@ -2739,7 +2739,7 @@
 "upcoming": 2,
 "bye": 0
 },
-"live_proj": 94.18
+"live_proj": 94.19
 }
 },
 "nfl": [
@@ -2992,9 +2992,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1689.94,
+"pf": 1689.95,
 "pf_season": 1595.76,
-"wk": 94.18
+"wk": 94.19
 },
 {
 "seed": null,
