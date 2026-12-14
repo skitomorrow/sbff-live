@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-14T07:58:59.880069+00:00",
+"updated": "2026-12-14T08:01:07.361220+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -12,7 +12,7 @@
 "pts": 159.24,
 "proj": 159.24,
 "wp": 1,
-"proj_pre": 129.09,
+"proj_pre": 128.65,
 "left": [],
 "proj_left": 0.0
 },
@@ -23,7 +23,7 @@
 "pts": 119.76,
 "proj": 119.76,
 "wp": 0,
-"proj_pre": 122.08,
+"proj_pre": 122.13,
 "left": [],
 "proj_left": 0.0
 },
@@ -39,7 +39,7 @@
 "pts": 144.1,
 "proj": 144.1,
 "wp": 1,
-"proj_pre": 122.52,
+"proj_pre": 122.31,
 "left": [],
 "proj_left": 0.0
 },
@@ -50,7 +50,7 @@
 "pts": 122.24,
 "proj": 122.24,
 "wp": 0,
-"proj_pre": 119.69,
+"proj_pre": 119.76,
 "left": [],
 "proj_left": 0.0
 },
@@ -66,7 +66,7 @@
 "pts": 103.28,
 "proj": 115.56,
 "wp": 0.9299999999999999,
-"proj_pre": 127.34,
+"proj_pre": 127.02,
 "left": [
 {
 "name": "Jaylen Warren",
@@ -91,7 +91,7 @@
 "pts": 70.98,
 "proj": 93.81,
 "wp": 0.07000000000000006,
-"proj_pre": 124.54,
+"proj_pre": 124.69,
 "left": [
 {
 "name": "Trevor Lawrence",
@@ -134,7 +134,7 @@
 "pts": 140.0,
 "proj": 140.0,
 "wp": 1,
-"proj_pre": 118.07,
+"proj_pre": 118.14,
 "left": [],
 "proj_left": 0.0
 },
@@ -145,7 +145,7 @@
 "pts": 113.48,
 "proj": 113.48,
 "wp": 0,
-"proj_pre": 133.9,
+"proj_pre": 134.01,
 "left": [],
 "proj_left": 0.0
 },
@@ -161,7 +161,7 @@
 "pts": 146.6,
 "proj": 146.6,
 "wp": 0.95,
-"proj_pre": 125.45,
+"proj_pre": 125.43,
 "left": [],
 "proj_left": 0.0
 },
@@ -172,7 +172,7 @@
 "pts": 129.1,
 "proj": 137.41,
 "wp": 0.050000000000000044,
-"proj_pre": 148.87,
+"proj_pre": 148.93,
 "left": [
 {
 "name": "Cam Little",
