@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T01:59:37.569460+00:00",
+"updated": "2026-12-15T02:01:44.995511+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -88,8 +88,8 @@
 "owner": "Tino",
 "team_id": "10",
 "team": "All Barkley No Bite",
-"pts": 78.74,
-"proj": 96.39,
+"pts": 76.74,
+"proj": 94.39,
 "wp": 0.010000000000000009,
 "proj_pre": 124.67,
 "left": [
@@ -115,8 +115,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "slot": "DEF",
 "inj": "",
-"pts": 11.0,
-"live_proj": 16.11,
+"pts": 9.0,
+"live_proj": 14.11,
 "clock": "15:00 - 2nd"
 }
 ],
@@ -953,13 +953,13 @@
 "nfl": "PIT",
 "slot": "BN",
 "inj": "",
-"pts": 0.0,
+"pts": 5.9,
 "game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "15:00 - 2nd",
 "pre_proj": 8.02,
-"live_proj": 6.01
+"live_proj": 11.91
 },
 {
 "name": "Pat Freiermuth",
@@ -2638,13 +2638,13 @@
 "nfl": "JAX",
 "slot": "DEF",
 "inj": "",
-"pts": 11.0,
+"pts": 9.0,
 "game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "15:00 - 2nd",
 "pre_proj": 6.81,
-"live_proj": 16.11
+"live_proj": 14.11
 }
 ],
 "bench": [
@@ -2739,7 +2739,7 @@
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 96.39
+"live_proj": 94.39
 }
 },
 "nfl": [
@@ -2992,9 +2992,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1692.15,
+"pf": 1690.15,
 "pf_season": 1595.76,
-"wk": 96.39
+"wk": 94.39
 },
 {
 "seed": null,
@@ -3104,9 +3104,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1674.5,
+"pf": 1672.5,
 "pf_season": 1595.76,
-"wk": 78.74
+"wk": 76.74
 },
 {
 "seed": null,
