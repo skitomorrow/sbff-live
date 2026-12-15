@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T04:14:29.100910+00:00",
+"updated": "2026-12-15T04:16:36.497960+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -2790,9 +2790,9 @@
 "away": "PIT",
 "home": "JAX",
 "kickoff": "2026-12-15T01:15:00+00:00",
-"scored": false,
-"away_score": null,
-"home_score": null
+"scored": true,
+"away_score": 9,
+"home_score": 27
 }
 ],
 "nfl_state": {
@@ -2826,8 +2826,8 @@
 "GB": "final",
 "PIT": "final",
 "JAX": "final",
-"ARI": "bye",
-"DAL": "bye"
+"DAL": "bye",
+"ARI": "bye"
 },
 "decided": {
 "g0": "a",
