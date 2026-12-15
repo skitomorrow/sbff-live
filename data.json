@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T00:14:57.339478+00:00",
+"updated": "2026-12-15T00:17:04.863276+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -66,7 +66,7 @@
 "pts": 103.28,
 "proj": 115.32,
 "wp": 0.9299999999999999,
-"proj_pre": 127.06,
+"proj_pre": 127.09,
 "left": [
 {
 "name": "Jaylen Warren",
@@ -91,7 +91,7 @@
 "pts": 70.98,
 "proj": 94.51,
 "wp": 0.07000000000000006,
-"proj_pre": 124.7,
+"proj_pre": 124.68,
 "left": [
 {
 "name": "Trevor Lawrence",
@@ -160,7 +160,7 @@
 "team": "Gibbs Getting a Krafty",
 "pts": 146.6,
 "proj": 146.6,
-"wp": 0.95,
+"wp": 0.96,
 "proj_pre": 117.37,
 "left": [],
 "proj_left": 0.0
@@ -171,8 +171,8 @@
 "team": "Likely Caff Injuries",
 "pts": 129.1,
 "proj": 137.36,
-"wp": 0.050000000000000044,
-"proj_pre": 148.92,
+"wp": 0.040000000000000036,
+"proj_pre": 148.89,
 "left": [
 {
 "name": "Cam Little",
