@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T03:48:55.109576+00:00",
+"updated": "2026-12-15T03:51:04.083782+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -730,13 +730,13 @@
 "nfl": "PIT",
 "slot": "BN",
 "inj": "",
-"pts": 1.1,
+"pts": 1.6,
 "game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
 "clock": "7:27 - 4th",
 "pre_proj": 6.82,
-"live_proj": 1.95
+"live_proj": 2.45
 },
 {
 "name": "Tyler Allgeier",
