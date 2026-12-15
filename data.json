@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T01:14:24.296239+00:00",
+"updated": "2026-12-15T01:16:33.662617+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -65,7 +65,7 @@
 "team": "No FNG way",
 "pts": 103.28,
 "proj": 114.27,
-"wp": 0.99,
+"wp": 0.9299999999999999,
 "proj_pre": 125.77,
 "left": [
 {
@@ -73,13 +73,13 @@
 "pos": "RB",
 "nfl": "JAX",
 "opp": "vs PIT",
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "slot": "RB",
 "inj": "",
 "pts": 0.0,
 "live_proj": 10.99,
-"clock": "12/14 - 8:15 PM EST"
+"clock": "15:00 - 1st"
 }
 ],
 "proj_left": 10.99
@@ -88,9 +88,9 @@
 "owner": "Tino",
 "team_id": "10",
 "team": "All Barkley No Bite",
-"pts": 70.98,
-"proj": 94.51,
-"wp": 0.010000000000000009,
+"pts": 85.98,
+"proj": 109.51,
+"wp": 0.07000000000000006,
 "proj_pre": 124.67,
 "left": [
 {
@@ -98,26 +98,26 @@
 "pos": "QB",
 "nfl": "JAX",
 "opp": "vs PIT",
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "slot": "QB",
 "inj": "",
 "pts": 0.0,
 "live_proj": 16.72,
-"clock": "12/14 - 8:15 PM EST"
+"clock": "15:00 - 1st"
 },
 {
 "name": "Jaguars",
 "pos": "DEF",
 "nfl": "JAX",
 "opp": "vs PIT",
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "slot": "DEF",
 "inj": "",
-"pts": 0.0,
-"live_proj": 6.81,
-"clock": "12/14 - 8:15 PM EST"
+"pts": 15.0,
+"live_proj": 21.81,
+"clock": "15:00 - 1st"
 }
 ],
 "proj_left": 23.53
@@ -179,13 +179,13 @@
 "pos": "K",
 "nfl": "JAX",
 "opp": "vs PIT",
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "slot": "K",
 "inj": "",
 "pts": 0.0,
 "live_proj": 8.26,
-"clock": "12/14 - 8:15 PM EST"
+"clock": "15:00 - 1st"
 }
 ],
 "proj_left": 8.26
@@ -466,10 +466,10 @@
 "slot": "BN",
 "inj": "O",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 0.0,
 "live_proj": 0.0
 },
@@ -717,10 +717,10 @@
 "slot": "BN",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 9.81,
 "live_proj": 9.81
 },
@@ -731,10 +731,10 @@
 "slot": "BN",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 6.79,
 "live_proj": 6.79
 },
@@ -954,10 +954,10 @@
 "slot": "BN",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 8.02,
 "live_proj": 8.02
 },
@@ -968,10 +968,10 @@
 "slot": "BN",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 5.69,
 "live_proj": 5.69
 },
@@ -1049,10 +1049,10 @@
 "slot": "RB",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 10.99,
 "live_proj": 10.99
 },
@@ -1163,10 +1163,10 @@
 "slot": "BN",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 12.04,
 "live_proj": 12.04
 },
@@ -1257,8 +1257,8 @@
 ],
 "counts": {
 "final": 9,
-"live": 0,
-"upcoming": 1,
+"live": 1,
+"upcoming": 0,
 "bye": 0
 },
 "live_proj": 114.27
@@ -1872,10 +1872,10 @@
 "slot": "K",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 8.26,
 "live_proj": 8.26
 },
@@ -1996,8 +1996,8 @@
 ],
 "counts": {
 "final": 9,
-"live": 0,
-"upcoming": 1,
+"live": 1,
+"upcoming": 0,
 "bye": 0
 },
 "live_proj": 137.36
@@ -2432,10 +2432,10 @@
 "slot": "BN",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 5.66,
 "live_proj": 5.66
 },
@@ -2513,10 +2513,10 @@
 "slot": "QB",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 16.72,
 "live_proj": 16.72
 },
@@ -2638,13 +2638,13 @@
 "nfl": "JAX",
 "slot": "DEF",
 "inj": "",
-"pts": 0.0,
-"game": "upcoming",
+"pts": 15.0,
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 6.81,
-"live_proj": 6.81
+"live_proj": 21.81
 }
 ],
 "bench": [
@@ -2683,10 +2683,10 @@
 "slot": "BN",
 "inj": "",
 "pts": 0.0,
-"game": "upcoming",
+"game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "12/14 - 8:15 PM EST",
+"clock": "15:00 - 1st",
 "pre_proj": 7.2,
 "live_proj": 7.2
 },
@@ -2735,11 +2735,11 @@
 ],
 "counts": {
 "final": 8,
-"live": 0,
-"upcoming": 2,
+"live": 2,
+"upcoming": 0,
 "bye": 0
 },
-"live_proj": 94.51
+"live_proj": 109.51
 }
 },
 "nfl": [
@@ -2893,8 +2893,8 @@
 "SF": "final",
 "BUF": "final",
 "GB": "final",
-"PIT": "upcoming",
-"JAX": "upcoming",
+"PIT": "live",
+"JAX": "live",
 "DAL": "bye",
 "ARI": "bye"
 },
@@ -2992,9 +2992,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1690.27,
+"pf": 1705.27,
 "pf_season": 1595.76,
-"wk": 94.51
+"wk": 109.51
 },
 {
 "seed": null,
@@ -3104,9 +3104,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1666.74,
+"pf": 1681.74,
 "pf_season": 1595.76,
-"wk": 70.98
+"wk": 85.98
 },
 {
 "seed": null,
