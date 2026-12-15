@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T01:05:33.618520+00:00",
+"updated": "2026-12-15T01:07:43.133790+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -64,25 +64,25 @@
 "team_id": "4",
 "team": "No FNG way",
 "pts": 103.28,
-"proj": 115.32,
+"proj": 114.27,
 "wp": 0.9299999999999999,
-"proj_pre": 127.16,
+"proj_pre": 125.77,
 "left": [
 {
-"name": "Jaylen Warren",
+"name": "Bhayshul Tuten",
 "pos": "RB",
-"nfl": "PIT",
-"opp": "@JAX",
+"nfl": "JAX",
+"opp": "vs PIT",
 "game": "upcoming",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "slot": "RB",
 "inj": "",
 "pts": 0.0,
-"live_proj": 12.04,
+"live_proj": 10.99,
 "clock": "12/14 - 8:15 PM EST"
 }
 ],
-"proj_left": 12.04
+"proj_left": 10.99
 },
 "b": {
 "owner": "Tino",
@@ -1029,20 +1029,6 @@
 "live_proj": 25.84
 },
 {
-"name": "Jaylen Warren",
-"pos": "RB",
-"nfl": "PIT",
-"slot": "RB",
-"inj": "",
-"pts": 0.0,
-"game": "upcoming",
-"kickoff": "2026-12-15T01:15:00+00:00",
-"opp": "@JAX",
-"clock": "12/14 - 8:15 PM EST",
-"pre_proj": 12.04,
-"live_proj": 12.04
-},
-{
 "name": "Dylan Sampson",
 "pos": "RB",
 "nfl": "CLE",
@@ -1055,6 +1041,20 @@
 "clock": "Final",
 "pre_proj": 11.49,
 "live_proj": 13.1
+},
+{
+"name": "Bhayshul Tuten",
+"pos": "RB",
+"nfl": "JAX",
+"slot": "RB",
+"inj": "",
+"pts": 0.0,
+"game": "upcoming",
+"kickoff": "2026-12-15T01:15:00+00:00",
+"opp": "vs PIT",
+"clock": "12/14 - 8:15 PM EST",
+"pre_proj": 10.99,
+"live_proj": 10.99
 },
 {
 "name": "Mike Evans",
@@ -1157,6 +1157,20 @@
 ],
 "bench": [
 {
+"name": "Jaylen Warren",
+"pos": "RB",
+"nfl": "PIT",
+"slot": "BN",
+"inj": "",
+"pts": 0.0,
+"game": "upcoming",
+"kickoff": "2026-12-15T01:15:00+00:00",
+"opp": "@JAX",
+"clock": "12/14 - 8:15 PM EST",
+"pre_proj": 12.04,
+"live_proj": 12.04
+},
+{
 "name": "Jacory Croskey-Merritt",
 "pos": "RB",
 "nfl": "WAS",
@@ -1213,20 +1227,6 @@
 "live_proj": 0.0
 },
 {
-"name": "Bhayshul Tuten",
-"pos": "RB",
-"nfl": "JAX",
-"slot": "BN",
-"inj": "",
-"pts": 0.0,
-"game": "upcoming",
-"kickoff": "2026-12-15T01:15:00+00:00",
-"opp": "vs PIT",
-"clock": "12/14 - 8:15 PM EST",
-"pre_proj": 10.99,
-"live_proj": 10.99
-},
-{
 "name": "Justice Hill",
 "pos": "RB",
 "nfl": "BAL",
@@ -1261,7 +1261,7 @@
 "upcoming": 1,
 "bye": 0
 },
-"live_proj": 115.32
+"live_proj": 114.27
 },
 "Chris": {
 "starters": [
@@ -2915,9 +2915,9 @@
 "w": 13,
 "l": 1,
 "t": 0,
-"pf": 2022.86,
+"pf": 2021.81,
 "pf_season": 1907.54,
-"wk": 115.32
+"wk": 114.27
 },
 {
 "seed": 2,
