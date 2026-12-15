@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T01:50:49.132486+00:00",
+"updated": "2026-12-15T01:52:57.852999+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -63,8 +63,8 @@
 "owner": "Watkins",
 "team_id": "4",
 "team": "No FNG way",
-"pts": 105.78,
-"proj": 114.43,
+"pts": 105.88,
+"proj": 114.53,
 "wp": 0.99,
 "proj_pre": 125.77,
 "left": [
@@ -77,8 +77,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "slot": "RB",
 "inj": "",
-"pts": 2.5,
-"live_proj": 11.15,
+"pts": 2.6,
+"live_proj": 11.25,
 "clock": "2:13 - 1st"
 }
 ],
@@ -88,8 +88,8 @@
 "owner": "Tino",
 "team_id": "10",
 "team": "All Barkley No Bite",
-"pts": 78.78,
-"proj": 97.3,
+"pts": 78.74,
+"proj": 97.26,
 "wp": 0.010000000000000009,
 "proj_pre": 124.67,
 "left": [
@@ -102,8 +102,8 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "slot": "QB",
 "inj": "",
-"pts": -3.2,
-"live_proj": 9.96,
+"pts": -3.24,
+"live_proj": 9.92,
 "clock": "2:13 - 1st"
 },
 {
@@ -1048,13 +1048,13 @@
 "nfl": "JAX",
 "slot": "RB",
 "inj": "",
-"pts": 2.5,
+"pts": 2.6,
 "game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "2:13 - 1st",
 "pre_proj": 10.99,
-"live_proj": 11.15
+"live_proj": 11.25
 },
 {
 "name": "Mike Evans",
@@ -1261,7 +1261,7 @@
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 114.43
+"live_proj": 114.53
 },
 "Chris": {
 "starters": [
@@ -2512,13 +2512,13 @@
 "nfl": "JAX",
 "slot": "QB",
 "inj": "",
-"pts": -3.2,
+"pts": -3.24,
 "game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "2:13 - 1st",
 "pre_proj": 16.72,
-"live_proj": 9.96
+"live_proj": 9.92
 },
 {
 "name": "Blake Corum",
@@ -2739,7 +2739,7 @@
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 97.3
+"live_proj": 97.26
 }
 },
 "nfl": [
@@ -2895,8 +2895,8 @@
 "GB": "final",
 "PIT": "live",
 "JAX": "live",
-"ARI": "bye",
-"DAL": "bye"
+"DAL": "bye",
+"ARI": "bye"
 },
 "decided": {
 "g0": "a",
@@ -2915,9 +2915,9 @@
 "w": 13,
 "l": 1,
 "t": 0,
-"pf": 2021.97,
+"pf": 2022.07,
 "pf_season": 1907.54,
-"wk": 114.43
+"wk": 114.53
 },
 {
 "seed": 2,
@@ -2992,9 +2992,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1693.06,
+"pf": 1693.02,
 "pf_season": 1595.76,
-"wk": 97.3
+"wk": 97.26
 },
 {
 "seed": null,
@@ -3027,9 +3027,9 @@
 "w": 13,
 "l": 1,
 "t": 0,
-"pf": 2013.32,
+"pf": 2013.42,
 "pf_season": 1907.54,
-"wk": 105.78
+"wk": 105.88
 },
 {
 "seed": 2,
@@ -3104,9 +3104,9 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1674.54,
+"pf": 1674.5,
 "pf_season": 1595.76,
-"wk": 78.78
+"wk": 78.74
 },
 {
 "seed": null,
