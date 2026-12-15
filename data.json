@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T04:05:58.122437+00:00",
+"updated": "2026-12-15T04:08:06.255600+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -63,66 +63,25 @@
 "owner": "Watkins",
 "team_id": "4",
 "team": "No FNG way",
-"pts": 116.68,
-"proj": 117.56,
-"wp": 0.99,
+"pts": 117.18,
+"proj": 117.18,
+"wp": 1,
 "proj_pre": 125.77,
-"left": [
-{
-"name": "Bhayshul Tuten",
-"pos": "RB",
-"nfl": "JAX",
-"opp": "vs PIT",
-"game": "live",
-"kickoff": "2026-12-15T01:15:00+00:00",
-"slot": "RB",
-"inj": "",
-"pts": 13.9,
-"live_proj": 14.28,
-"clock": "2:00 - 4th"
-}
-],
-"proj_left": 0.88
+"left": [],
+"proj_left": 0.0
 },
 "b": {
 "owner": "Tino",
 "team_id": "10",
 "team": "All Barkley No Bite",
-"pts": 88.38,
-"proj": 89.19,
-"wp": 0.010000000000000009,
+"pts": 88.18,
+"proj": 88.18,
+"wp": 0,
 "proj_pre": 124.67,
-"left": [
-{
-"name": "Trevor Lawrence",
-"pos": "QB",
-"nfl": "JAX",
-"opp": "vs PIT",
-"game": "live",
-"kickoff": "2026-12-15T01:15:00+00:00",
-"slot": "QB",
-"inj": "",
-"pts": 7.4,
-"live_proj": 7.98,
-"clock": "2:00 - 4th"
+"left": [],
+"proj_left": 0.0
 },
-{
-"name": "Jaguars",
-"pos": "DEF",
-"nfl": "JAX",
-"opp": "vs PIT",
-"game": "live",
-"kickoff": "2026-12-15T01:15:00+00:00",
-"slot": "DEF",
-"inj": "",
-"pts": 10.0,
-"live_proj": 10.23,
-"clock": "2:00 - 4th"
-}
-],
-"proj_left": 0.81
-},
-"decided": null,
+"decided": "a",
 "id": "g2"
 },
 {
@@ -160,7 +119,7 @@
 "team": "Gibbs Getting a Krafty",
 "pts": 146.6,
 "proj": 146.6,
-"wp": 0.99,
+"wp": 1,
 "proj_pre": 117.37,
 "left": [],
 "proj_left": 0.0
@@ -170,27 +129,13 @@
 "team_id": "7",
 "team": "Likely Caff Injuries",
 "pts": 137.1,
-"proj": 137.37,
-"wp": 0.010000000000000009,
+"proj": 137.1,
+"wp": 0,
 "proj_pre": 148.89,
-"left": [
-{
-"name": "Cam Little",
-"pos": "K",
-"nfl": "JAX",
-"opp": "vs PIT",
-"game": "live",
-"kickoff": "2026-12-15T01:15:00+00:00",
-"slot": "K",
-"inj": "",
-"pts": 8.0,
-"live_proj": 8.27,
-"clock": "2:00 - 4th"
-}
-],
-"proj_left": 0.27
+"left": [],
+"proj_left": 0.0
 },
-"decided": null,
+"decided": "a",
 "id": "g4"
 }
 ],
@@ -466,10 +411,10 @@
 "slot": "BN",
 "inj": "O",
 "pts": 0.0,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 0.0,
 "live_proj": 0.0
 },
@@ -717,12 +662,12 @@
 "slot": "BN",
 "inj": "",
 "pts": 19.3,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 10.02,
-"live_proj": 19.63
+"live_proj": 19.3
 },
 {
 "name": "Rico Dowdle",
@@ -731,12 +676,12 @@
 "slot": "BN",
 "inj": "",
 "pts": 3.0,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 6.82,
-"live_proj": 3.23
+"live_proj": 3.0
 },
 {
 "name": "Tyler Allgeier",
@@ -954,12 +899,12 @@
 "slot": "BN",
 "inj": "",
 "pts": 10.6,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 7.96,
-"live_proj": 10.87
+"live_proj": 10.6
 },
 {
 "name": "Pat Freiermuth",
@@ -968,12 +913,12 @@
 "slot": "BN",
 "inj": "",
 "pts": 7.2,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 5.67,
-"live_proj": 7.39
+"live_proj": 7.2
 },
 {
 "name": "Quinshon Judkins",
@@ -1049,12 +994,12 @@
 "slot": "RB",
 "inj": "",
 "pts": 13.9,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 11.3,
-"live_proj": 14.28
+"live_proj": 13.9
 },
 {
 "name": "Mike Evans",
@@ -1163,12 +1108,12 @@
 "slot": "BN",
 "inj": "",
 "pts": 7.9,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 12.12,
-"live_proj": 8.3
+"live_proj": 7.9
 },
 {
 "name": "Jacory Croskey-Merritt",
@@ -1256,12 +1201,12 @@
 }
 ],
 "counts": {
-"final": 9,
-"live": 1,
+"final": 10,
+"live": 0,
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 117.56
+"live_proj": 117.18
 },
 "Chris": {
 "starters": [
@@ -1872,12 +1817,12 @@
 "slot": "K",
 "inj": "",
 "pts": 8.0,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 8.2,
-"live_proj": 8.27
+"live_proj": 8.0
 },
 {
 "name": "Raiders",
@@ -1981,12 +1926,12 @@
 }
 ],
 "counts": {
-"final": 9,
-"live": 1,
+"final": 10,
+"live": 0,
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 137.37
+"live_proj": 137.1
 },
 "Wiggy": {
 "starters": [
@@ -2418,12 +2363,12 @@
 "slot": "BN",
 "inj": "",
 "pts": 4.1,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "@JAX",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 5.63,
-"live_proj": 4.29
+"live_proj": 4.1
 },
 {
 "name": "Colston Loveland",
@@ -2498,13 +2443,13 @@
 "nfl": "JAX",
 "slot": "QB",
 "inj": "",
-"pts": 7.4,
-"game": "live",
+"pts": 7.2,
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 17.3,
-"live_proj": 7.98
+"live_proj": 7.2
 },
 {
 "name": "Blake Corum",
@@ -2625,12 +2570,12 @@
 "slot": "DEF",
 "inj": "",
 "pts": 10.0,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 6.81,
-"live_proj": 10.23
+"live_proj": 10.0
 }
 ],
 "bench": [
@@ -2669,12 +2614,12 @@
 "slot": "BN",
 "inj": "",
 "pts": 7.4,
-"game": "live",
+"game": "final",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
-"clock": "2:00 - 4th",
+"clock": "Final",
 "pre_proj": 8.26,
-"live_proj": 7.68
+"live_proj": 7.4
 },
 {
 "name": "Kaelon Black",
@@ -2720,12 +2665,12 @@
 }
 ],
 "counts": {
-"final": 8,
-"live": 2,
+"final": 10,
+"live": 0,
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 89.19
+"live_proj": 88.18
 }
 },
 "nfl": [
@@ -2879,20 +2824,19 @@
 "SF": "final",
 "BUF": "final",
 "GB": "final",
-"PIT": "live",
-"JAX": "live",
-"DAL": "bye",
-"ARI": "bye"
+"PIT": "final",
+"JAX": "final",
+"ARI": "bye",
+"DAL": "bye"
 },
 "decided": {
 "g0": "a",
 "g1": "a",
-"g3": "a"
+"g2": "a",
+"g3": "a",
+"g4": "a"
 },
-"undecided": [
-"g2",
-"g4"
-],
+"undecided": [],
 "view_proj": [
 {
 "seed": 1,
@@ -2901,121 +2845,9 @@
 "w": 13,
 "l": 1,
 "t": 0,
-"pf": 2025.1,
+"pf": 2024.72,
 "pf_season": 1907.54,
-"wk": 117.56
-},
-{
-"seed": 2,
-"owner": "Rich",
-"team": "Gibbs Getting a Krafty",
-"w": 10,
-"l": 4,
-"t": 0,
-"pf": 1979.44,
-"pf_season": 1832.84,
-"wk": 146.6
-},
-{
-"seed": 3,
-"owner": "Jon",
-"team": "Likely Caff Injuries",
-"w": 9,
-"l": 5,
-"t": 0,
-"pf": 2035.83,
-"pf_season": 1898.46,
-"wk": 137.37
-},
-{
-"seed": 4,
-"owner": "Jay",
-"team": "Firesale",
-"w": 8,
-"l": 6,
-"t": 0,
-"pf": 1826.72,
-"pf_season": 1682.62,
-"wk": 144.1
-},
-{
-"seed": 5,
-"owner": "Andre",
-"team": "Master Shraders Cook Clan",
-"w": 7,
-"l": 7,
-"t": 0,
-"pf": 1950.82,
-"pf_season": 1828.58,
-"wk": 122.24
-},
-{
-"seed": 6,
-"owner": "Wiggy",
-"team": "Good as Golden",
-"w": 6,
-"l": 8,
-"t": 0,
-"pf": 1852.12,
-"pf_season": 1738.64,
-"wk": 113.48
-},
-{
-"seed": null,
-"owner": "Mark",
-"team": "Set it & Forget it",
-"w": 7,
-"l": 7,
-"t": 0,
-"pf": 1851.02,
-"pf_season": 1731.26,
-"wk": 119.76
-},
-{
-"seed": null,
-"owner": "Tino",
-"team": "All Barkley No Bite",
-"w": 4,
-"l": 10,
-"t": 0,
-"pf": 1684.95,
-"pf_season": 1595.76,
-"wk": 89.19
-},
-{
-"seed": null,
-"owner": "Ryan",
-"team": "Multi-Agentic Swarm",
-"w": 4,
-"l": 10,
-"t": 0,
-"pf": 1636.66,
-"pf_season": 1477.42,
-"wk": 159.24
-},
-{
-"seed": null,
-"owner": "Chris",
-"team": "I May Field a Good Team in '27",
-"w": 2,
-"l": 12,
-"t": 0,
-"pf": 1625.1,
-"pf_season": 1485.1,
-"wk": 140.0
-}
-],
-"view_live": [
-{
-"seed": 1,
-"owner": "Watkins",
-"team": "No FNG way",
-"w": 13,
-"l": 1,
-"t": 0,
-"pf": 2024.22,
-"pf_season": 1907.54,
-"wk": 116.68
+"wk": 117.18
 },
 {
 "seed": 2,
@@ -3090,9 +2922,121 @@
 "w": 4,
 "l": 10,
 "t": 0,
-"pf": 1684.14,
+"pf": 1683.94,
 "pf_season": 1595.76,
-"wk": 88.38
+"wk": 88.18
+},
+{
+"seed": null,
+"owner": "Ryan",
+"team": "Multi-Agentic Swarm",
+"w": 4,
+"l": 10,
+"t": 0,
+"pf": 1636.66,
+"pf_season": 1477.42,
+"wk": 159.24
+},
+{
+"seed": null,
+"owner": "Chris",
+"team": "I May Field a Good Team in '27",
+"w": 2,
+"l": 12,
+"t": 0,
+"pf": 1625.1,
+"pf_season": 1485.1,
+"wk": 140.0
+}
+],
+"view_live": [
+{
+"seed": 1,
+"owner": "Watkins",
+"team": "No FNG way",
+"w": 13,
+"l": 1,
+"t": 0,
+"pf": 2024.72,
+"pf_season": 1907.54,
+"wk": 117.18
+},
+{
+"seed": 2,
+"owner": "Rich",
+"team": "Gibbs Getting a Krafty",
+"w": 10,
+"l": 4,
+"t": 0,
+"pf": 1979.44,
+"pf_season": 1832.84,
+"wk": 146.6
+},
+{
+"seed": 3,
+"owner": "Jon",
+"team": "Likely Caff Injuries",
+"w": 9,
+"l": 5,
+"t": 0,
+"pf": 2035.56,
+"pf_season": 1898.46,
+"wk": 137.1
+},
+{
+"seed": 4,
+"owner": "Jay",
+"team": "Firesale",
+"w": 8,
+"l": 6,
+"t": 0,
+"pf": 1826.72,
+"pf_season": 1682.62,
+"wk": 144.1
+},
+{
+"seed": 5,
+"owner": "Andre",
+"team": "Master Shraders Cook Clan",
+"w": 7,
+"l": 7,
+"t": 0,
+"pf": 1950.82,
+"pf_season": 1828.58,
+"wk": 122.24
+},
+{
+"seed": 6,
+"owner": "Wiggy",
+"team": "Good as Golden",
+"w": 6,
+"l": 8,
+"t": 0,
+"pf": 1852.12,
+"pf_season": 1738.64,
+"wk": 113.48
+},
+{
+"seed": null,
+"owner": "Mark",
+"team": "Set it & Forget it",
+"w": 7,
+"l": 7,
+"t": 0,
+"pf": 1851.02,
+"pf_season": 1731.26,
+"wk": 119.76
+},
+{
+"seed": null,
+"owner": "Tino",
+"team": "All Barkley No Bite",
+"w": 4,
+"l": 10,
+"t": 0,
+"pf": 1683.94,
+"pf_season": 1595.76,
+"wk": 88.18
 },
 {
 "seed": null,
@@ -3119,90 +3063,62 @@
 ],
 "scen_proj": {
 "Watkins": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
 "bye_if": "Clinched.",
-"bye_n": 4,
+"bye_n": 1,
 "seeds": [
 {
 "seed": 1,
-"n": 4,
+"n": 1,
 "if": "Clinched."
 }
 ],
 "best_seed": 1,
 "worst_seed": 1,
-"interests": [
-{
-"game": "g2",
-"want": "a",
-"own": true
-}
-]
+"interests": []
 },
 "Jon": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
-"bye_if": "Jon beats Rich",
-"bye_n": 2,
+"bye_if": null,
+"bye_n": 0,
 "seeds": [
 {
-"seed": 2,
-"n": 2,
-"if": "Jon beats Rich"
-},
-{
 "seed": 3,
-"n": 2,
-"if": "Rich beats Jon"
+"n": 1,
+"if": "Clinched."
 }
 ],
-"best_seed": 2,
+"best_seed": 3,
 "worst_seed": 3,
-"interests": [
-{
-"game": "g4",
-"want": "b",
-"own": true
-}
-]
+"interests": []
 },
 "Rich": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
-"bye_if": "Rich beats Jon",
-"bye_n": 2,
+"bye_if": "Clinched.",
+"bye_n": 1,
 "seeds": [
 {
 "seed": 2,
-"n": 2,
-"if": "Rich beats Jon"
-},
-{
-"seed": 3,
-"n": 2,
-"if": "Jon beats Rich"
+"n": 1,
+"if": "Clinched."
 }
 ],
 "best_seed": 2,
-"worst_seed": 3,
-"interests": [
-{
-"game": "g4",
-"want": "a",
-"own": true
-}
-]
+"worst_seed": 2,
+"interests": []
 },
 "Andre": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
 "bye_if": null,
@@ -3210,7 +3126,7 @@
 "seeds": [
 {
 "seed": 5,
-"n": 4,
+"n": 1,
 "if": "Clinched."
 }
 ],
@@ -3220,7 +3136,7 @@
 },
 "Mark": {
 "n_in": 0,
-"n_total": 4,
+"n_total": 1,
 "status": "out",
 "in_if": "Eliminated.",
 "bye_if": null,
@@ -3231,8 +3147,8 @@
 "interests": []
 },
 "Jay": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
 "bye_if": null,
@@ -3240,7 +3156,7 @@
 "seeds": [
 {
 "seed": 4,
-"n": 4,
+"n": 1,
 "if": "Clinched."
 }
 ],
@@ -3249,8 +3165,8 @@
 "interests": []
 },
 "Wiggy": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
 "bye_if": null,
@@ -3258,7 +3174,7 @@
 "seeds": [
 {
 "seed": 6,
-"n": 4,
+"n": 1,
 "if": "Clinched."
 }
 ],
@@ -3268,7 +3184,7 @@
 },
 "Tino": {
 "n_in": 0,
-"n_total": 4,
+"n_total": 1,
 "status": "out",
 "in_if": "Eliminated.",
 "bye_if": null,
@@ -3276,17 +3192,11 @@
 "seeds": [],
 "best_seed": null,
 "worst_seed": null,
-"interests": [
-{
-"game": "g2",
-"want": "b",
-"own": true
-}
-]
+"interests": []
 },
 "Ryan": {
 "n_in": 0,
-"n_total": 4,
+"n_total": 1,
 "status": "out",
 "in_if": "Eliminated.",
 "bye_if": null,
@@ -3298,7 +3208,7 @@
 },
 "Chris": {
 "n_in": 0,
-"n_total": 4,
+"n_total": 1,
 "status": "out",
 "in_if": "Eliminated.",
 "bye_if": null,
@@ -3311,90 +3221,62 @@
 },
 "scen_live": {
 "Watkins": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
 "bye_if": "Clinched.",
-"bye_n": 4,
+"bye_n": 1,
 "seeds": [
 {
 "seed": 1,
-"n": 4,
+"n": 1,
 "if": "Clinched."
 }
 ],
 "best_seed": 1,
 "worst_seed": 1,
-"interests": [
-{
-"game": "g2",
-"want": "a",
-"own": true
-}
-]
+"interests": []
 },
 "Jon": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
-"bye_if": "Jon beats Rich",
-"bye_n": 2,
+"bye_if": null,
+"bye_n": 0,
 "seeds": [
 {
-"seed": 2,
-"n": 2,
-"if": "Jon beats Rich"
-},
-{
 "seed": 3,
-"n": 2,
-"if": "Rich beats Jon"
+"n": 1,
+"if": "Clinched."
 }
 ],
-"best_seed": 2,
+"best_seed": 3,
 "worst_seed": 3,
-"interests": [
-{
-"game": "g4",
-"want": "b",
-"own": true
-}
-]
+"interests": []
 },
 "Rich": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
-"bye_if": "Rich beats Jon",
-"bye_n": 2,
+"bye_if": "Clinched.",
+"bye_n": 1,
 "seeds": [
 {
 "seed": 2,
-"n": 2,
-"if": "Rich beats Jon"
-},
-{
-"seed": 3,
-"n": 2,
-"if": "Jon beats Rich"
+"n": 1,
+"if": "Clinched."
 }
 ],
 "best_seed": 2,
-"worst_seed": 3,
-"interests": [
-{
-"game": "g4",
-"want": "a",
-"own": true
-}
-]
+"worst_seed": 2,
+"interests": []
 },
 "Andre": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
 "bye_if": null,
@@ -3402,7 +3284,7 @@
 "seeds": [
 {
 "seed": 5,
-"n": 4,
+"n": 1,
 "if": "Clinched."
 }
 ],
@@ -3412,7 +3294,7 @@
 },
 "Mark": {
 "n_in": 0,
-"n_total": 4,
+"n_total": 1,
 "status": "out",
 "in_if": "Eliminated.",
 "bye_if": null,
@@ -3423,8 +3305,8 @@
 "interests": []
 },
 "Jay": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
 "bye_if": null,
@@ -3432,7 +3314,7 @@
 "seeds": [
 {
 "seed": 4,
-"n": 4,
+"n": 1,
 "if": "Clinched."
 }
 ],
@@ -3441,8 +3323,8 @@
 "interests": []
 },
 "Wiggy": {
-"n_in": 4,
-"n_total": 4,
+"n_in": 1,
+"n_total": 1,
 "status": "clinched",
 "in_if": "Clinched.",
 "bye_if": null,
@@ -3450,7 +3332,7 @@
 "seeds": [
 {
 "seed": 6,
-"n": 4,
+"n": 1,
 "if": "Clinched."
 }
 ],
@@ -3460,7 +3342,7 @@
 },
 "Tino": {
 "n_in": 0,
-"n_total": 4,
+"n_total": 1,
 "status": "out",
 "in_if": "Eliminated.",
 "bye_if": null,
@@ -3468,17 +3350,11 @@
 "seeds": [],
 "best_seed": null,
 "worst_seed": null,
-"interests": [
-{
-"game": "g2",
-"want": "b",
-"own": true
-}
-]
+"interests": []
 },
 "Ryan": {
 "n_in": 0,
-"n_total": 4,
+"n_total": 1,
 "status": "out",
 "in_if": "Eliminated.",
 "bye_if": null,
@@ -3490,7 +3366,7 @@
 },
 "Chris": {
 "n_in": 0,
-"n_total": 4,
+"n_total": 1,
 "status": "out",
 "in_if": "Eliminated.",
 "bye_if": null,
