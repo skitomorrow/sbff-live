@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T00:00:04.526385+00:00",
+"updated": "2026-12-15T00:02:11.934498+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -12,7 +12,7 @@
 "pts": 159.24,
 "proj": 159.24,
 "wp": 1,
-"proj_pre": 128.65,
+"proj_pre": 128.69,
 "left": [],
 "proj_left": 0.0
 },
@@ -23,7 +23,7 @@
 "pts": 119.76,
 "proj": 119.76,
 "wp": 0,
-"proj_pre": 122.13,
+"proj_pre": 122.15,
 "left": [],
 "proj_left": 0.0
 },
@@ -66,7 +66,7 @@
 "pts": 103.28,
 "proj": 115.32,
 "wp": 0.9299999999999999,
-"proj_pre": 127.02,
+"proj_pre": 127.06,
 "left": [
 {
 "name": "Jaylen Warren",
@@ -161,7 +161,7 @@
 "pts": 146.6,
 "proj": 146.6,
 "wp": 0.95,
-"proj_pre": 117.36,
+"proj_pre": 117.37,
 "left": [],
 "proj_left": 0.0
 },
@@ -172,7 +172,7 @@
 "pts": 129.1,
 "proj": 137.36,
 "wp": 0.050000000000000044,
-"proj_pre": 148.9,
+"proj_pre": 148.92,
 "left": [
 {
 "name": "Cam Little",
@@ -2895,8 +2895,8 @@
 "GB": "final",
 "PIT": "upcoming",
 "JAX": "upcoming",
-"ARI": "bye",
-"DAL": "bye"
+"DAL": "bye",
+"ARI": "bye"
 },
 "decided": {
 "g0": "a",
