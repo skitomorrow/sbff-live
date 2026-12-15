@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T03:27:23.406474+00:00",
+"updated": "2026-12-15T03:29:30.873960+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -1978,20 +1978,6 @@
 "clock": "Final",
 "pre_proj": 6.82,
 "live_proj": 3.4
-},
-{
-"name": "Isiah Pacheco",
-"pos": "RB",
-"nfl": "DET",
-"slot": "IR",
-"inj": "",
-"pts": 8.2,
-"game": "final",
-"kickoff": "2026-12-13T18:00:00+00:00",
-"opp": "vs TEN",
-"clock": "Final",
-"pre_proj": 7.2,
-"live_proj": 8.2
 }
 ],
 "counts": {
@@ -2895,8 +2881,8 @@
 "GB": "final",
 "PIT": "live",
 "JAX": "live",
-"ARI": "bye",
-"DAL": "bye"
+"DAL": "bye",
+"ARI": "bye"
 },
 "decided": {
 "g0": "a",
