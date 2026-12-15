@@ -1,6 +1,6 @@
 {
 "week": 14,
-"updated": "2026-12-15T04:03:50.269040+00:00",
+"updated": "2026-12-15T04:05:58.122437+00:00",
 "league": "SBFF",
 "games": [
 {
@@ -64,7 +64,7 @@
 "team_id": "4",
 "team": "No FNG way",
 "pts": 116.68,
-"proj": 117.06,
+"proj": 117.56,
 "wp": 0.99,
 "proj_pre": 125.77,
 "left": [
@@ -77,12 +77,12 @@
 "kickoff": "2026-12-15T01:15:00+00:00",
 "slot": "RB",
 "inj": "",
-"pts": 13.4,
-"live_proj": 13.78,
+"pts": 13.9,
+"live_proj": 14.28,
 "clock": "2:00 - 4th"
 }
 ],
-"proj_left": 0.38
+"proj_left": 0.88
 },
 "b": {
 "owner": "Tino",
@@ -1048,13 +1048,13 @@
 "nfl": "JAX",
 "slot": "RB",
 "inj": "",
-"pts": 13.4,
+"pts": 13.9,
 "game": "live",
 "kickoff": "2026-12-15T01:15:00+00:00",
 "opp": "vs PIT",
 "clock": "2:00 - 4th",
 "pre_proj": 11.3,
-"live_proj": 13.78
+"live_proj": 14.28
 },
 {
 "name": "Mike Evans",
@@ -1261,7 +1261,7 @@
 "upcoming": 0,
 "bye": 0
 },
-"live_proj": 117.06
+"live_proj": 117.56
 },
 "Chris": {
 "starters": [
@@ -2901,9 +2901,9 @@
 "w": 13,
 "l": 1,
 "t": 0,
-"pf": 2024.6,
+"pf": 2025.1,
 "pf_season": 1907.54,
-"wk": 117.06
+"wk": 117.56
 },
 {
 "seed": 2,
